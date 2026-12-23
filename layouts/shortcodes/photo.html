@@ -1,0 +1,1 @@
+<figure class="photo{{ with .Get "class" }} {{ . }}{{ end }}"><img src="{{ printf "img/blog/comunidad/%s" (.Get "src") | relURL }}" alt="{{ .Get "caption" }}" loading="lazy"><figcaption>{{ .Get "caption" }}</figcaption></figure>
