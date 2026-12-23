@@ -1,6 +1,12 @@
 # Publicaciones / Publications
 # Para agregar un paper, copiá un bloque y completá los campos.
 # type: article | preprint | review | conference | thesis
+- title: "Data-driven prioritization and experimental validation of anti-Trypanosoma cruzi drug candidates"
+  authors: "Didier Garnham M. Directores: Agüero F, Salas Sarduy E"
+  journal: "Tesis de Doctorado en Biología Molecular y Biotecnología, EByN - UNSAM"
+  year: 2026
+  type: thesis
+  pdf: "https://drive.google.com/file/d/1bjKygqLB50Bk6M_BWOenhQ8ejutRlbsu/view"
 - title: "Purine derivatives as potential agents against Chagas disease: Ex vivo, in vitro, in silico evaluation, and identification of targets in Trypanosoma cruzi"
   authors: "Delgado T, González-González A, Didier Garnham M, Salas-Sarduy E, Rivera G, Alonso V, Serra E, Gómez-Escobedo R, Bertrand JL, Nogueda-Torres B, Salas CO"
   journal: "Biomedicine & Pharmacotherapy"
