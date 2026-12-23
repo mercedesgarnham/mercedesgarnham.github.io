@@ -1,0 +1,7 @@
+<div class="social">
+  {{ with site.Params.scholar }}<a class="btn" href="{{ . }}">Google Scholar</a>{{ end }}
+  {{ with site.Params.github }}<a class="btn" href="{{ . }}">GitHub</a>{{ end }}
+  {{ with site.Params.linkedin }}<a class="btn" href="{{ . }}">LinkedIn</a>{{ end }}
+  {{ with site.Params.twitter }}<a class="btn" href="{{ . }}">X / Twitter</a>{{ end }}
+  {{ with site.Params.cv }}<a class="btn primary" href="{{ . | absURL }}">{{ i18n "cv" }} (PDF)</a>{{ end }}
+</div>

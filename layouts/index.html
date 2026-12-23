@@ -1,0 +1,33 @@
+{{ define "main" }}
+{{ $l := site.Language.Lang }}{{ $p := site.Data.profile }}
+<section class="hero">
+  <img class="avatar" src="{{ site.Params.avatar | relURL }}" alt="Mercedes Didier Garnham">
+  <div>
+    <h1>{{ site.Title }}</h1>
+    <p class="role">{{ site.Params.role }}</p>
+    <p class="org"><a href="{{ $p.organization.url }}">{{ $p.organization.name }}</a></p>
+    {{ partial "social.html" . }}
+  </div>
+</section>
+<section class="about">
+  <div class="bio">{{ .Content }}</div>
+  <aside>
+    <h3>{{ i18n "interests" }}</h3>
+    <ul class="tags">{{ range index $p (printf "interests_%s" $l) }}<li>{{ . }}</li>{{ end }}</ul>
+    <h3>{{ i18n "education" }}</h3>
+    <ul class="edu">{{ range $p.education }}<li><strong>{{ partial "loc" (dict "i" . "f" "degree" "l" $l) }}</strong><br>{{ .institution }}, {{ .year }}</li>{{ end }}</ul>
+  </aside>
+</section>
+<section class="cards sections">
+  {{ range slice "talks" "publications" "teaching" "certifications" "projects" }}
+    {{ with site.GetPage (printf "/%s" .) }}<a class="card" href="{{ .RelPermalink }}"><h3>{{ .Title }}</h3><p>{{ .Description }}</p></a>{{ end }}
+  {{ end }}
+</section>
+{{ with site.GetPage "/blog" }}
+<section>
+  <h2>{{ i18n "latest_posts" }}</h2>
+  {{ range first 3 .Pages }}{{ partial "post-item.html" . }}{{ end }}
+  <p><a href="{{ .RelPermalink }}">{{ i18n "all_posts" }} →</a></p>
+</section>
+{{ end }}
+{{ end }}

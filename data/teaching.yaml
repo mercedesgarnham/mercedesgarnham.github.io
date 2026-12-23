@@ -1,0 +1,13 @@
+# Cursos dictados / Courses taught
+# Ejemplo (borrá el "#" de cada línea para activarlo):
+# - title_es: "Introducción a Python para biología"
+#   title_en: "Introduction to Python for biology"
+#   type: course            # course | workshop
+#   institution: "RSG Argentina"
+#   year: 2024
+#   hours: 12
+#   description_es: "Curso virtual para estudiantes de grado."
+#   description_en: "Online course for undergraduate students."
+#   video: "https://www.youtube.com/watch?v=..."
+#   materials: "https://github.com/..."
+[]

@@ -1,0 +1,17 @@
+# Proyectos destacados / Featured projects
+# Debajo de estos, la página muestra automáticamente todos tus repositorios públicos de GitHub.
+- name: "RSG Argentina"
+  url: "https://rsg-argentina.netlify.app/"
+  tags: ["Comunidad", "ISCB"]
+  description_es: "Grupo Regional de Estudiantes en Bioinformática de Argentina (ISCB). Voluntaria desde 2018; pasé por redes, secretaría y vicepresidencia, y hoy soy presidenta."
+  description_en: "Regional Student Group in Bioinformatics, Argentina (ISCB). Volunteer since 2018; social media lead, secretary, vice-president and currently president."
+- name: "Women in Bioinformatics and Data Science LA"
+  url: "https://wbds.la/index.htm"
+  tags: ["Comunidad", "Diversidad"]
+  description_es: "Comunidad que visibiliza la investigación de mujeres en bioinformática y ciencia de datos en América Latina. Participé entre 2020 y 2022, llegando a coordinadora general."
+  description_en: "Community that highlights research by women in bioinformatics and data science in Latin America. I took part in 2020-2022, ending as general coordinator."
+- name: "SEH2Bioinfo"
+  url: "https://seh2bioinfo.netlify.app/"
+  tags: ["Simposio", "2022"]
+  description_es: "Simposio de Estudiantes Hispanohablantes de Bioinformática y Biología Computacional, para quitar las barreras de idioma en la comunicación científica."
+  description_en: "Spanish-speaking Students Symposium on Bioinformatics and Computational Biology, removing language barriers in science communication."

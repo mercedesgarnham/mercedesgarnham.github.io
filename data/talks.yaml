@@ -1,0 +1,16 @@
+# Charlas y pósters / Talks and posters
+# type: talk | poster | workshop
+# slides / poster: subí el PDF a static/files/talks/ y poné la ruta "files/talks/archivo.pdf",
+#                  o pegá un link externo (Drive, Speaker Deck, etc.).
+- title_es: "Dando vida a los datos: Python en bioinformática"
+  title_en: "Bringing data to life: Python in bioinformatics"
+  type: talk
+  event: "PyDay Hurlingham 2024"
+  event_url: "https://eventos.python.org.ar/events/pyday-hurlingham-2024/"
+  location: "Universidad Nacional de Hurlingham, Buenos Aires, Argentina"
+  date: 2024-10-26
+  abstract_es: "Cómo Python se convirtió en una herramienta fundamental en bioinformática: desde la manipulación de secuencias genéticas hasta la visualización de datos complejos, con ejemplos prácticos."
+  abstract_en: "How Python became a core tool in bioinformatics, from handling genetic sequences to visualizing complex data, with hands-on examples."
+  slides: "https://drive.google.com/file/d/13N3f72GC7HWARrXwyjouRDV1KZIEGYDN/view?usp=drive_link"
+  poster: ""
+  video: ""

@@ -1,0 +1,4 @@
+{{- /* Links locales (files/...) pasan por relURL; externos quedan igual */ -}}
+{{- $u := . -}}
+{{- if not (or (hasPrefix $u "http") (hasPrefix $u "/")) -}}{{- $u = $u | absURL -}}{{- end -}}
+{{- return $u -}}

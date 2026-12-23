@@ -1,0 +1,14 @@
+organization:
+  name: "IIBIO-CONICET · Universidad Nacional de San Martín"
+  url: "https://www.trypanosomatics.org/"
+interests_es: ["Quimiogenómica", "Enfermedades desatendidas", "Descubrimiento de fármacos", "Divulgación de la bioinformática"]
+interests_en: ["Chemogenomics", "Neglected diseases", "Drug discovery", "Bioinformatics outreach"]
+education:
+  - degree_es: "Doctorado (en curso)"
+    degree_en: "PhD (in progress)"
+    institution: "Universidad Nacional de San Martín"
+    year: "2027"
+  - degree_es: "Licenciatura en Biotecnología"
+    degree_en: "BSc in Biotechnology"
+    institution: "Universidad Nacional de Hurlingham"
+    year: "2021"

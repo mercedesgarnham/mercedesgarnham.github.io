@@ -1,0 +1,40 @@
+# Publicaciones / Publications
+# Para agregar un paper, copiá un bloque y completá los campos.
+# type: article | preprint | review | conference | thesis
+- title: "Prioritization of chemical scaffolds using the TDR Targets database: An integrative workflow for Trypanosoma cruzi drug discovery"
+  authors: "Urán Landaburu L, Didier Garnham M, Salas Sarduy E, Agüero F"
+  journal: "PLoS Neglected Tropical Diseases"
+  year: 2026
+  details: "20(8): e0014648"
+  type: article
+  doi: "10.1371/journal.pntd.0014648"
+  pmid: "42636248"
+  pdf: ""
+  code: ""
+
+- title: "New hit compounds against Trypanosoma cruzi derived from mining yeast chemogenomic profiling data"
+  authors: "Didier Garnham M, Urán Landaburu L, Salas Sarduy E, Agüero F"
+  journal: "Antimicrobial Agents and Chemotherapy"
+  year: 2026
+  details: "70(7): e0011726"
+  type: article
+  doi: "10.1128/aac.00117-26"
+  pmid: "42240393"
+
+- title: "Identification of Antifungal Agents AR-12 and Fosmanogepix as Anti-Trypanosoma cruzi Drugs through an Enhanced Fluorogenic β-Galactosidase Phenotypic Screening Assay"
+  authors: "Didier Garnham M, Agüero FA, Ramírez JC, Agüero F, Salas-Sarduy E"
+  journal: "ACS Infectious Diseases"
+  year: 2026
+  details: "12(2): 724-737"
+  type: article
+  doi: "10.1021/acsinfecdis.5c00900"
+  pmid: "41479158"
+
+- title: "Targeting trypanosomes: how chemogenomics and artificial intelligence can guide drug discovery"
+  authors: "Urán Landaburu L, Didier Garnham M, Agüero F"
+  journal: "Biochemical Society Transactions"
+  year: 2023
+  details: "51(1): 195-206"
+  type: review
+  doi: "10.1042/BST20220618"
+  pmid: "36606702"

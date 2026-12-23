@@ -1,0 +1,39 @@
+baseURL = "https://mercedesgarnham.github.io/"
+title = "Mercedes Didier Garnham"
+defaultContentLanguage = "es"
+defaultContentLanguageInSubdir = false
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
+
+[params]
+  author = "Mercedes Didier Garnham"
+  avatar = "img/avatar.jpg"
+  cv = "files/cv.pdf"
+  github_user = "mercedesgarnham"
+  # Redes / Social
+  scholar = "https://scholar.google.com/citations?hl=es&user=UyjyQysAAAAJ"
+  github = "https://github.com/mercedesgarnham"
+  linkedin = "https://www.linkedin.com/in/mercedes-didier-garnham/"
+  twitter = "https://twitter.com/MMDidierGarnham"
+
+[languages]
+  [languages.es]
+    languageName = "ES"
+    weight = 1
+    contentDir = "content/es"
+    [languages.es.params]
+      role = "Bioinformática · Doctoranda CONICET"
+      description = "Bioinformática aplicada al descubrimiento de fármacos para enfermedades desatendidas."
+  [languages.en]
+    languageName = "EN"
+    weight = 2
+    contentDir = "content/en"
+    [languages.en.params]
+      role = "Bioinformatician · CONICET PhD fellow"
+      description = "Bioinformatics applied to drug discovery for neglected diseases."
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[outputs]
+  home = ["HTML", "RSS"]

@@ -1,0 +1,4 @@
+{{- /* Devuelve campo_<idioma> o campo. Uso: partial "loc" (dict "i" . "f" "title" "l" $lang) */ -}}
+{{- $v := index .i (printf "%s_%s" .f .l) -}}
+{{- if not $v -}}{{- $v = index .i .f -}}{{- end -}}
+{{- return $v -}}

@@ -1,0 +1,16 @@
+{{ define "main" }}{{ partial "section-head.html" . }}{{ $l := site.Language.Lang }}
+{{ $items := sort site.Data.teaching "year" "desc" }}
+{{ if not $items }}{{ partial "empty.html" . }}{{ end }}
+<div class="cards">
+{{ range $items }}
+<article class="card">
+  <span class="badge">{{ i18n (cond (eq .type "workshop") "workshop" "course") }}</span>
+  <h3>{{ partial "loc" (dict "i" . "f" "title" "l" $l) }}</h3>
+  <p class="meta">{{ .institution }} · {{ .year }}{{ with .hours }} · {{ . }} {{ i18n "hours" }}{{ end }}</p>
+  {{ with partial "loc" (dict "i" . "f" "description" "l" $l) }}<p>{{ . }}</p>{{ end }}
+  <div class="links">
+    {{ with .video }}<a class="btn primary" href="{{ . }}">▶ {{ i18n "video" }}</a>{{ end }}
+    {{ with .materials }}<a class="btn" href="{{ partial "link.html" . }}">{{ i18n "slides" }}</a>{{ end }}
+  </div>
+</article>
+{{ end }}</div>{{ end }}

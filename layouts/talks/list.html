@@ -1,0 +1,16 @@
+{{ define "main" }}{{ partial "section-head.html" . }}{{ $l := site.Language.Lang }}
+{{ $items := sort site.Data.talks "date" "desc" }}
+{{ if not $items }}{{ partial "empty.html" . }}{{ end }}
+{{ range $items }}
+<article class="item">
+  <time>{{ time.Format ":date_long" .date }}</time> · <span class="badge">{{ i18n (cond (eq .type "poster") "poster_type" (cond (eq .type "workshop") "workshop" "talk")) }}</span>
+  <h3>{{ partial "loc" (dict "i" . "f" "title" "l" $l) }}</h3>
+  <p class="meta">{{ with .event_url }}<a href="{{ . }}">{{ end }}{{ .event }}{{ if .event_url }}</a>{{ end }}{{ with .location }} · {{ . }}{{ end }}</p>
+  {{ with partial "loc" (dict "i" . "f" "abstract" "l" $l) }}<p>{{ . }}</p>{{ end }}
+  <div class="links">
+    {{ with .slides }}<a class="btn" href="{{ partial "link.html" . }}">{{ i18n "slides" }}</a>{{ end }}
+    {{ with .poster }}<a class="btn" href="{{ partial "link.html" . }}">{{ i18n "poster" }}</a>{{ end }}
+    {{ with .video }}<a class="btn" href="{{ . }}">{{ i18n "video" }}</a>{{ end }}
+  </div>
+</article>
+{{ end }}{{ end }}

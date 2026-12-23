@@ -1,0 +1,9 @@
+# Certificaciones y cursos tomados / Certifications and training
+# Ejemplo (borrá el "#" de cada línea para activarlo):
+# - title_es: "Aprendizaje automático aplicado a biología"
+#   title_en: "Machine learning applied to biology"
+#   institution: "EMBL-EBI"
+#   year: 2023
+#   hours: 40
+#   certificate: "files/certificates/archivo.pdf"   # o un link externo
+[]
