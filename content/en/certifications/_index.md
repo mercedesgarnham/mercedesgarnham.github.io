@@ -1,4 +1,4 @@
 ---
-title: "Certifications and training"
-description: "Courses, certifications and training I have completed."
+title: "Training, grants and awards"
+description: "Courses and certifications I have completed, fellowships, grants and awards."
 ---

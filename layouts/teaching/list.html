@@ -1,5 +1,5 @@
 {{ define "main" }}{{ partial "section-head.html" . }}{{ $l := site.Language.Lang }}
-{{ $items := sort site.Data.teaching "year" "desc" }}
+{{ $items := site.Data.teaching }}
 {{ if not $items }}{{ partial "empty.html" . }}{{ end }}
 <div class="cards">
 {{ range $items }}
@@ -8,9 +8,15 @@
   <h3>{{ partial "loc" (dict "i" . "f" "title" "l" $l) }}</h3>
   <p class="meta">{{ .institution }} · {{ .year }}{{ with .hours }} · {{ . }} {{ i18n "hours" }}{{ end }}</p>
   {{ with partial "loc" (dict "i" . "f" "description" "l" $l) }}<p>{{ . }}</p>{{ end }}
-  <div class="links">
+  {{ if or .video .materials .page }}<div class="links">
     {{ with .video }}<a class="btn primary" href="{{ . }}">▶ {{ i18n "video" }}</a>{{ end }}
     {{ with .materials }}<a class="btn" href="{{ partial "link.html" . }}">{{ i18n "slides" }}</a>{{ end }}
-  </div>
+    {{ with .page }}<a class="btn" href="{{ . }}">{{ i18n "course_page" }}</a>{{ end }}
+  </div>{{ end }}
 </article>
-{{ end }}</div>{{ end }}
+{{ end }}</div>
+{{ with site.Data.positions }}<h2>{{ i18n "positions" }}</h2>
+<ul class="timeline">{{ range . }}<li><span class="year">{{ .years }}</span><div><strong>{{ partial "loc" (dict "i" . "f" "role" "l" $l) }}</strong><br><span class="meta">{{ .institution }}</span></div></li>{{ end }}</ul>{{ end }}
+{{ with site.Data.supervision }}<h2>{{ i18n "supervision" }}</h2>
+<ul class="timeline">{{ range . }}<li><span class="year">{{ .years }}</span><div><strong>{{ .student }}</strong>: {{ partial "loc" (dict "i" . "f" "topic" "l" $l) }}<br><span class="meta">{{ partial "loc" (dict "i" . "f" "level" "l" $l) }}</span></div></li>{{ end }}</ul>{{ end }}
+{{ end }}

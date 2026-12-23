@@ -3,13 +3,13 @@
 - name: "RSG Argentina"
   url: "https://rsg-argentina.netlify.app/"
   tags: ["Comunidad", "ISCB"]
-  description_es: "Grupo Regional de Estudiantes en Bioinformática de Argentina (ISCB). Voluntaria desde 2018; pasé por redes, secretaría y vicepresidencia, y hoy soy presidenta."
-  description_en: "Regional Student Group in Bioinformatics, Argentina (ISCB). Volunteer since 2018; social media lead, secretary, vice-president and currently president."
+  description_es: "Grupo Regional de Estudiantes en Bioinformática de Argentina (ISCB). Miembro desde 2018: comité organizador, vicepresidenta (2021-2022), presidenta (2023-2024) y tesorera (2025-hoy)."
+  description_en: "Regional Student Group in Bioinformatics, Argentina (ISCB). Member since 2018: organizing committee, vice-president (2021-2022), president (2023-2024) and treasurer (2025-present)."
 - name: "Women in Bioinformatics and Data Science LA"
   url: "https://wbds.la/index.htm"
   tags: ["Comunidad", "Diversidad"]
-  description_es: "Comunidad que visibiliza la investigación de mujeres en bioinformática y ciencia de datos en América Latina. Participé entre 2020 y 2022, llegando a coordinadora general."
-  description_en: "Community that highlights research by women in bioinformatics and data science in Latin America. I took part in 2020-2022, ending as general coordinator."
+  description_es: "Comunidad que visibiliza la investigación de mujeres en bioinformática y ciencia de datos en América Latina. Comité organizador 2020-2022 y coordinadora del espacio de formación continua (2021)."
+  description_en: "Community that highlights research by women in bioinformatics and data science in Latin America. Organizing committee 2020-2022 and continuing education coordinator (2021)."
 - name: "SEH2Bioinfo"
   url: "https://seh2bioinfo.netlify.app/"
   tags: ["Simposio", "2022"]

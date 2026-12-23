@@ -1,5 +1,9 @@
 {{ define "main" }}{{ partial "section-head.html" . }}{{ $l := site.Language.Lang }}
-<h2>{{ i18n "featured" }}</h2>
+{{ with site.Data.research }}<h2>{{ i18n "research" }}</h2>
+<div class="cards">{{ range . }}
+<{{ if .url }}a href="{{ .url }}"{{ else }}div{{ end }} class="card"><h3>{{ partial "loc" (dict "i" . "f" "name" "l" $l) }}</h3><p class="meta">{{ .years }}</p><p>{{ partial "loc" (dict "i" . "f" "description" "l" $l) }}</p></{{ if .url }}a{{ else }}div{{ end }}>
+{{ end }}</div>{{ end }}
+<h2>{{ i18n "communities" }}</h2>
 <div class="cards">
 {{ range site.Data.projects }}
 <a class="card" href="{{ .url }}">
@@ -8,6 +12,8 @@
   {{ with .tags }}<ul class="tags small">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
 </a>
 {{ end }}</div>
+{{ with site.Data.events }}<h2>{{ i18n "events" }}</h2>
+<ul class="timeline">{{ range . }}<li><span class="year">{{ .date }}</span><div><strong>{{ .name }}</strong><br><span class="meta">{{ .place }}</span></div></li>{{ end }}</ul>{{ end }}
 <h2>{{ i18n "all_repos" }}</h2>
 <div class="cards" id="repos" data-user="{{ site.Params.github_user }}" data-updated="{{ i18n "updated" }}"><p class="empty">{{ i18n "loading" }}</p></div>
 <script>

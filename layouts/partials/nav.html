@@ -6,7 +6,7 @@
   <nav>
     {{ range slice "blog" "talks" "publications" "teaching" "certifications" "projects" }}
       {{ with site.GetPage (printf "/%s" .) }}
-        <a href="{{ .RelPermalink }}" {{ if eq $.Section .Section }}class="active"{{ end }}>{{ .Title | replaceRE " y formación| and training" "" }}</a>
+        <a href="{{ .RelPermalink }}" {{ if eq $.Section .Section }}class="active"{{ end }}>{{ .Title | replaceRE ", becas y premios|, grants and awards" "" }}</a>
       {{ end }}
     {{ end }}
     {{ range $.Translations }}<a class="lang" href="{{ .RelPermalink }}" hreflang="{{ .Lang }}">{{ .Language.LanguageName }}</a>{{ end }}

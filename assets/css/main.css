@@ -49,3 +49,7 @@ a.card:hover{transform:translateY(-2px);border-color:var(--accent);text-decorati
 .post{max-width:720px}.post img{max-width:100%;border-radius:8px}
 footer{text-align:center;color:var(--muted);font-size:.85rem;padding:2rem 1rem;border-top:1px solid var(--line)}
 .card h3{overflow-wrap:anywhere}#theme svg{width:16px;height:16px;vertical-align:middle}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}.filters button{cursor:pointer;font:inherit;font-size:.85rem}
+.yearhead{font-size:1.3rem;color:var(--accent);border:none;margin-top:1.8rem;margin-bottom:0}
+.badge.award{background:#fef3c7;color:#92400e}[data-theme=dark] .badge.award{background:#3a2e10;color:#fcd34d}
+.timeline .year{min-width:6.5rem;font-size:.9rem}

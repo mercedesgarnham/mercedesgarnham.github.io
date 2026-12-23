@@ -1,4 +1,4 @@
 ---
 title: "Charlas"
-description: "Charlas, pósters y talleres, con sus slides."
+description: "Charlas invitadas, presentaciones orales y pósters en congresos, con slides y videos."
 ---

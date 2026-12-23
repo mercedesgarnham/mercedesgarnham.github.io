@@ -1,4 +1,4 @@
 ---
 title: "Proyectos"
-description: "Mis proyectos de software y comunidades."
+description: "Líneas de investigación, comunidades, eventos que organicé y mi código en GitHub."
 ---

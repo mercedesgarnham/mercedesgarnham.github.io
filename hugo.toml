@@ -22,14 +22,14 @@ disableKinds = ["taxonomy", "term"]
     weight = 1
     contentDir = "content/es"
     [languages.es.params]
-      role = "Bioinformática · Doctoranda CONICET"
+      role = "Bioinformática · Investigadora posdoctoral"
       description = "Bioinformática aplicada al descubrimiento de fármacos para enfermedades desatendidas."
   [languages.en]
     languageName = "EN"
     weight = 2
     contentDir = "content/en"
     [languages.en.params]
-      role = "Bioinformatician · CONICET PhD fellow"
+      role = "Bioinformatician · Postdoctoral researcher"
       description = "Bioinformatics applied to drug discovery for neglected diseases."
 
 [markup.goldmark.renderer]

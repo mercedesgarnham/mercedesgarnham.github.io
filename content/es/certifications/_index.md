@@ -1,4 +1,4 @@
 ---
-title: "Certificaciones y formación"
-description: "Cursos, certificaciones y capacitaciones que tomé."
+title: "Formación, becas y premios"
+description: "Cursos y certificaciones que tomé, becas, subsidios y premios."
 ---

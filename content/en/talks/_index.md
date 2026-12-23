@@ -1,4 +1,4 @@
 ---
 title: "Talks"
-description: "Talks, posters and workshops, with slides."
+description: "Invited talks, oral presentations and conference posters, with slides and videos."
 ---

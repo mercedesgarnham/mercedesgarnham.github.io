@@ -1,16 +1,31 @@
 {{ define "main" }}{{ partial "section-head.html" . }}{{ $l := site.Language.Lang }}
-{{ $items := sort site.Data.talks "date" "desc" }}
+{{ $items := sort site.Data.talks "year" "desc" }}
 {{ if not $items }}{{ partial "empty.html" . }}{{ end }}
+{{ $types := dict "invited" "invited" "oral" "oral" "poster" "poster_type" "workshop" "workshop" "talk" "talk" }}
+<div class="filters" id="filters">
+  <button class="btn primary" data-f="all">{{ if eq $l "es" }}Todas{{ else }}All{{ end }}</button>
+  {{ range slice "invited" "talk" "oral" "poster" }}<button class="btn" data-f="{{ . }}">{{ i18n (index $types .) }}</button>{{ end }}
+</div>
+{{ $prev := "" }}
 {{ range $items }}
-<article class="item">
-  <time>{{ time.Format ":date_long" .date }}</time> · <span class="badge">{{ i18n (cond (eq .type "poster") "poster_type" (cond (eq .type "workshop") "workshop" "talk")) }}</span>
+{{ if ne (string .year) $prev }}<h2 class="yearhead">{{ .year }}</h2>{{ $prev = string .year }}{{ end }}
+<article class="item talk" data-type="{{ .type }}">
+  <span class="badge">{{ i18n (index $types .type) }}</span>{{ with .date }} <time>{{ time.Format ":date_long" . }}</time>{{ end }}
+  {{ with partial "loc" (dict "i" . "f" "award" "l" $l) }} <span class="badge award">★ {{ . }}</span>{{ end }}
   <h3>{{ partial "loc" (dict "i" . "f" "title" "l" $l) }}</h3>
   <p class="meta">{{ with .event_url }}<a href="{{ . }}">{{ end }}{{ .event }}{{ if .event_url }}</a>{{ end }}{{ with .location }} · {{ . }}{{ end }}</p>
   {{ with partial "loc" (dict "i" . "f" "abstract" "l" $l) }}<p>{{ . }}</p>{{ end }}
-  <div class="links">
+  {{ if or .slides .poster .video }}<div class="links">
     {{ with .slides }}<a class="btn" href="{{ partial "link.html" . }}">{{ i18n "slides" }}</a>{{ end }}
     {{ with .poster }}<a class="btn" href="{{ partial "link.html" . }}">{{ i18n "poster" }}</a>{{ end }}
-    {{ with .video }}<a class="btn" href="{{ . }}">{{ i18n "video" }}</a>{{ end }}
-  </div>
+    {{ with .video }}<a class="btn primary" href="{{ . }}">▶ {{ i18n "video" }}</a>{{ end }}
+  </div>{{ end }}
 </article>
-{{ end }}{{ end }}
+{{ end }}
+<script>
+document.querySelectorAll('#filters button').forEach(b=>b.onclick=()=>{const f=b.dataset.f;
+document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('primary',x===b));
+document.querySelectorAll('.talk').forEach(a=>a.hidden=!(f==='all'||a.dataset.type===f));
+document.querySelectorAll('.yearhead').forEach(h=>{let n=h.nextElementSibling,v=false;while(n&&!n.classList.contains('yearhead')){if(n.classList.contains('talk')&&!n.hidden)v=true;n=n.nextElementSibling}h.hidden=!v})});
+</script>
+{{ end }}

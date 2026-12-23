@@ -1,9 +1,45 @@
-# Certificaciones y cursos tomados / Certifications and training
-# Ejemplo (borrá el "#" de cada línea para activarlo):
-# - title_es: "Aprendizaje automático aplicado a biología"
-#   title_en: "Machine learning applied to biology"
-#   institution: "EMBL-EBI"
-#   year: 2023
-#   hours: 40
-#   certificate: "files/certificates/archivo.pdf"   # o un link externo
-[]
+# Cursos tomados y certificaciones / Training and certifications
+# certificate: "files/certificates/archivo.pdf" o link externo
+- title_es: "Diplomatura en Bionegocios (en curso)"
+  title_en: "Diploma in BioBusiness (in progress)"
+  institution: "UNSAM"
+  year: 2026
+- title_es: "Especialización en Inteligencia Artificial (en curso)"
+  title_en: "Specialization in Artificial Intelligence (in progress)"
+  institution: "UNAHUR"
+  year: 2026
+- title_es: "BiotrAIn: Conceptos, enfoques y aplicaciones de la Inteligencia Artificial en biociencias"
+  title_en: "BiotrAIn: Concepts, approaches and applications of Artificial Intelligence in bioscience"
+  institution: "Chan Zuckerberg Initiative, EMBL-EBI, UCR, CABANA"
+  year: 2026
+  hours: 50
+- title_es: "Programación en Python para análisis de datos y machine learning"
+  title_en: "Python programming for data analysis and machine learning"
+  institution: "UNCuyo"
+  year: 2024
+  hours: 60
+- title_es: "Practical Aspects of Drug Discovery"
+  title_en: "Practical Aspects of Drug Discovery"
+  institution: "Wellcome Connecting Science / CNPEM, Brasil"
+  year: 2023
+  hours: 45
+- title_es: "Curso Internacional de Biología Molecular de Tripanosomátidos"
+  title_en: "International Course on Molecular Biology of Trypanosomatids"
+  institution: "INGEBI / UNU-BIOLAC"
+  year: 2023
+  hours: 50
+- title_es: "SARS-CoV-2: bioinformática aplicada a la evolución viral y la vigilancia genómica"
+  title_en: "SARS-CoV-2: bioinformatics applied to viral evolution and genomic surveillance"
+  institution: "FCEN - UBA, Instituto de Cálculo"
+  year: 2021
+  hours: 40
+- title_es: "Estrategias bioinformáticas para el estudio de Enfermedades Tropicales Desatendidas"
+  title_en: "Bioinformatics strategies for the study of Neglected Tropical Diseases"
+  institution: "CABANA"
+  year: 2021
+  hours: 40
+- title_es: "Aplicaciones de la secuenciación de nueva generación al estudio de enfermedades emergentes y desatendidas humanas y animales"
+  title_en: "Applications of Next-Generation Sequencing to emerging and neglected human and animal diseases"
+  institution: "INTA"
+  year: 2020
+  hours: 40

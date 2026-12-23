@@ -16,6 +16,8 @@
     <ul class="tags">{{ range index $p (printf "interests_%s" $l) }}<li>{{ . }}</li>{{ end }}</ul>
     <h3>{{ i18n "education" }}</h3>
     <ul class="edu">{{ range $p.education }}<li><strong>{{ partial "loc" (dict "i" . "f" "degree" "l" $l) }}</strong><br>{{ .institution }}, {{ .year }}</li>{{ end }}</ul>
+    <h3>{{ i18n "roles" }}</h3>
+    <ul class="edu">{{ range $p.roles }}<li>{{ with .url }}<a href="{{ . }}">{{ end }}{{ partial "loc" (dict "i" . "f" "role" "l" $l) }}{{ if .url }}</a>{{ end }}<br><span class="meta">{{ .years }}</span></li>{{ end }}</ul>
   </aside>
 </section>
 <section class="cards sections">

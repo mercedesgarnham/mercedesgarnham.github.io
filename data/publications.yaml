@@ -38,3 +38,17 @@
   type: review
   doi: "10.1042/BST20220618"
   pmid: "36606702"
+
+- title: "Highlights of the 1st Latin American Conference of Women in Bioinformatics and Data Science"
+  authors: "Didier Garnham M, et al."
+  journal: "The Biophysicist"
+  year: 2021
+  type: article
+  doi: "10.35459/tbp.2020.000174"
+
+- title: "Detección de SARS-CoV-2 en contactos estrechos asintomáticos de casos confirmados por diagnóstico molecular, Provincia de Buenos Aires, Argentina"
+  authors: "Fischerman L, Ercole R, Mozgovoj M, Dus Santos MJ, Didier Garnham M, Remes Lenicov F, Benvenutti ML, Santana L, Domínguez L, Gauna S, Ameri L, Varela T, Kreplak N, García E, Pifano M"
+  journal: "SciELO Preprints"
+  year: 2021
+  type: preprint
+  doi: "10.1590/SciELOPreprints.1843"
