@@ -1,0 +1,50 @@
+# Línea de carrera para "Sobre mí" / Career timeline for "About"
+# kind: study | research | teaching | award
+- year: "2017"
+  kind: study
+  title_es: "Empiezo la Licenciatura en Biotecnología"
+  title_en: "I start my BSc in Biotechnology"
+  text_es: "Universidad Nacional de Hurlingham (UNAHUR)."
+  text_en: "Universidad Nacional de Hurlingham (UNAHUR)."
+- year: "2019"
+  kind: teaching
+  title_es: "Primeros pasos en docencia"
+  title_en: "First steps in teaching"
+  text_es: "Ayudante de segunda por concurso en Biología General (UNAHUR)."
+  text_en: "Junior teaching assistant (competitive) in General Biology (UNAHUR)."
+- year: "2020"
+  kind: research
+  title_es: "Beca EVC-CIN y Unidad de Diagnóstico COVID"
+  title_en: "EVC-CIN fellowship and COVID Diagnostic Unit"
+  text_es: "Investigación de grado y diagnóstico molecular de SARS-CoV-2 en la UNAHUR durante la pandemia."
+  text_en: "Undergraduate research and molecular diagnosis of SARS-CoV-2 at UNAHUR during the pandemic."
+- year: "2021"
+  kind: award
+  title_es: "Licenciada en Biotecnología, medalla al mejor promedio"
+  title_en: "BSc in Biotechnology, best GPA medal"
+  text_es: "Tesis calificada 10/10 y medalla al mejor promedio en los 10 años de la UNAHUR. Empiezo el doctorado en la UNSAM con beca CONICET y soy JTP de Química."
+  text_en: "Thesis graded 10/10 and best GPA medal for UNAHUR's 10th anniversary. I start my PhD at UNSAM with a CONICET fellowship and become head of practical work in Chemistry."
+- year: "2023"
+  kind: research
+  title_es: "Quimiogenómica e IA para tripanosomas"
+  title_en: "Chemogenomics and AI for trypanosomes"
+  text_es: "Review en Biochemical Society Transactions. Empiezo a dar clases de bioinformática en la UNSAM."
+  text_en: "Review in Biochemical Society Transactions. I start teaching bioinformatics at UNSAM."
+- year: "2024"
+  kind: award
+  title_es: "Social Media Editor de Parasitology"
+  title_en: "Social Media Editor at Parasitology"
+  text_es: "Cambridge University Press. Además, Future Innovators Mentorship (Biodata Developers Network, Wellcome Sanger Institute)."
+  text_en: "Cambridge University Press. Also, Future Innovators Mentorship (Biodata Developers Network, Wellcome Sanger Institute)."
+- year: "2025"
+  kind: award
+  title_es: "RSTMH Early Career Grant y SPIRIT (SNSF)"
+  title_en: "RSTMH Early Career Grant and SPIRIT (SNSF)"
+  text_es: "Investigadora responsable de un proyecto de descubrimiento de fármacos guiado por IA para Chagas."
+  text_en: "Lead researcher on an AI-driven drug discovery project for Chagas disease."
+- year: "2026"
+  kind: research
+  title_es: "Doctora y posdoc en TDR Targets v7"
+  title_en: "PhD and postdoc on TDR Targets v7"
+  text_es: "Defiendo la tesis \"Data-driven prioritization and experimental validation of anti-Trypanosoma cruzi drug candidates\" y empiezo el posdoctorado en el IIBIO. Tutora principal de Bioinformática en la UdeSA."
+  text_en: "I defend my thesis \"Data-driven prioritization and experimental validation of anti-Trypanosoma cruzi drug candidates\" and start my postdoc at IIBIO. Lead tutor in Bioinformatics at UdeSA."

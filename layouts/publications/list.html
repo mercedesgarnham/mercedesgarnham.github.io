@@ -1,18 +1,40 @@
 {{ define "main" }}{{ partial "section-head.html" . }}
 {{ $items := sort site.Data.publications "year" "desc" }}
 {{ if not $items }}{{ partial "empty.html" . }}{{ end }}
+{{ $years := slice }}{{ range $items }}{{ $years = $years | append (string .year) }}{{ end }}{{ $years = uniq $years }}
+<div class="filterbar" id="filterbar">
+  <div class="chips" data-key="type">
+    <button class="chip on" data-v="all">{{ i18n "all" }}</button>
+    {{ range slice "article" "review" "preprint" "thesis" }}<button class="chip" data-v="{{ . }}">{{ i18n . }}</button>{{ end }}
+  </div>
+  <div class="chips" data-key="topic">
+    <button class="chip on" data-v="all">{{ i18n "all_topics" }}</button>
+    {{ range slice "chagas" "ai" "covid" "community" }}<button class="chip" data-v="{{ . }}">{{ i18n (printf "topic_%s" .) }}</button>{{ end }}
+  </div>
+  <select data-key="year" aria-label="{{ i18n "all_years" }}"><option value="all">{{ i18n "all_years" }}</option>{{ range $years }}<option>{{ . }}</option>{{ end }}</select>
+</div>
 {{ range $items }}
-<article class="item pub">
+{{ $t := .title }}{{ $topics := slice }}
+{{ if findRE "(?i)cruzi|chagas|trypanosom" $t }}{{ $topics = $topics | append "chagas" }}{{ end }}
+{{ if findRE "(?i)data|artificial|chemogenomic|database|prioriti|in silico" $t }}{{ $topics = $topics | append "ai" }}{{ end }}
+{{ if findRE "(?i)sars|covid" $t }}{{ $topics = $topics | append "covid" }}{{ end }}
+{{ if findRE "(?i)women|conference" $t }}{{ $topics = $topics | append "community" }}{{ end }}
+{{ $cite := printf "%s. %s. %s. %v" .authors .title .journal .year }}{{ with .details }}{{ $cite = printf "%s;%s" $cite . }}{{ end }}{{ with .doi }}{{ $cite = printf "%s. doi:%s" $cite . }}{{ end }}
+<article class="item pub fitem" data-type="{{ .type }}" data-year="{{ .year }}" data-topic="{{ delimit $topics " " }}">
   <span class="year">{{ .year }}</span>
   <h3>{{ with .doi }}<a href="https://doi.org/{{ . }}">{{ end }}{{ .title }}{{ if .doi }}</a>{{ end }}</h3>
   <p class="authors">{{ replace .authors "Didier Garnham M" "<strong>Didier Garnham M</strong>" | safeHTML }}</p>
-  <p class="meta"><em>{{ .journal }}</em>{{ with .details }}, {{ . }}{{ end }}{{ if eq .type "review" }} · <span class="badge">Review</span>{{ end }}{{ if eq .type "preprint" }} · <span class="badge">Preprint</span>{{ end }}</p>
+  <p class="meta"><span class="journal">{{ .journal }}</span>{{ with .details }}, {{ . }}{{ end }} · <span class="badge t-{{ .type }}">{{ i18n .type }}</span></p>
   <div class="links">
     {{ with .doi }}<a class="btn" href="https://doi.org/{{ . }}">DOI</a>{{ end }}
     {{ with .pmid }}<a class="btn" href="https://pubmed.ncbi.nlm.nih.gov/{{ . }}/">PubMed</a>{{ end }}
     {{ with .pdf }}<a class="btn" href="{{ partial "link.html" . }}">{{ i18n "pdf" }}</a>{{ end }}
     {{ with .code }}<a class="btn" href="{{ . }}">{{ i18n "code" }}</a>{{ end }}
+    <button class="btn cite-btn" data-cite="{{ $cite }}" data-ok="{{ i18n "copied" }}">{{ partial "icons.html" "copy" }} <span>{{ i18n "copy_cite" }}</span></button>
   </div>
 </article>
-{{ end }}<p class="links"><a class="btn" href="https://scholar.google.com/citations?user=UyjyQysAAAAJ">Google Scholar</a></p>
+{{ end }}
+<p class="empty" id="noresults" hidden>—</p>
+<p class="links"><a class="btn" href="https://scholar.google.com/citations?user=UyjyQysAAAAJ">Google Scholar</a></p>
+{{ partial "filter-js.html" . }}
 {{ end }}

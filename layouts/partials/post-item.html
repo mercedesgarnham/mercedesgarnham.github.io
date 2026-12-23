@@ -1,6 +1,9 @@
-<article class="item">
-  <time>{{ .Date | time.Format ":date_long" }}</time>
-  <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
-  <p>{{ .Summary | plainify | truncate 220 }}</p>
-  {{ with .Params.tags }}<ul class="tags small">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
+<article class="item post-item reveal">
+  <a class="post-thumb" href="{{ .RelPermalink }}">{{ with .Params.hero }}<img src="{{ . | relURL }}" alt="" loading="lazy">{{ else }}<span class="thumb-ph">{{ substr .Title 0 1 }}</span>{{ end }}</a>
+  <div>
+    <time>{{ .Date | time.Format ":date_long" }}</time>
+    <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    <p>{{ .Summary | plainify | truncate 220 }}</p>
+    {{ with .Params.tags }}<ul class="tags small">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
+  </div>
 </article>

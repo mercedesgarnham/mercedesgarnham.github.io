@@ -2,6 +2,7 @@
 # Debajo de estos, la página muestra automáticamente todos tus repositorios públicos de GitHub.
 - name: "RSG Argentina"
   url: "https://rsg-argentina.netlify.app/"
+  img: "img/blog/comunidad/9sajib-grupo.jpg"
   tags: ["Comunidad", "ISCB"]
   description_es: "Grupo Regional de Estudiantes en Bioinformática de Argentina (ISCB). Miembro desde 2018: comité organizador, vicepresidenta (2021-2022), presidenta (2023-2024) y tesorera (2025-hoy)."
   description_en: "Regional Student Group in Bioinformatics, Argentina (ISCB). Member since 2018: organizing committee, vice-president (2021-2022), president (2023-2024) and treasurer (2025-present)."
@@ -12,6 +13,7 @@
   description_en: "Community that highlights research by women in bioinformatics and data science in Latin America. Organizing committee 2020-2022 and continuing education coordinator (2021)."
 - name: "SEH2Bioinfo"
   url: "https://seh2bioinfo.netlify.app/"
+  img: "img/blog/comunidad/2seh2bioinfo.jpg"
   tags: ["Simposio", "2022"]
   description_es: "Simposio de Estudiantes Hispanohablantes de Bioinformática y Biología Computacional, para quitar las barreras de idioma en la comunicación científica."
   description_en: "Spanish-speaking Students Symposium on Bioinformatics and Computational Biology, removing language barriers in science communication."

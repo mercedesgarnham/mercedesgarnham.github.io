@@ -1,16 +1,24 @@
 {{ $home := site.Home }}
 <header class="nav">
-  <a class="brand" href="{{ $home.RelPermalink }}">Mercedes Didier Garnham</a>
+  <a class="brand" href="{{ $home.RelPermalink }}"><span class="brand-mark">MDG</span> Mercedes Didier Garnham</a>
   <input type="checkbox" id="menu-toggle" aria-label="Menu">
-  <label for="menu-toggle" class="burger">☰</label>
+  <label for="menu-toggle" class="burger" aria-hidden="true">☰</label>
   <nav>
-    {{ range slice "blog" "talks" "publications" "teaching" "certifications" "projects" }}
-      {{ with site.GetPage (printf "/%s" .) }}
-        <a href="{{ .RelPermalink }}" {{ if eq $.Section .Section }}class="active"{{ end }}>{{ .Title | replaceRE ", becas y premios|, grants and awards" "" }}</a>
-      {{ end }}
+    {{ range slice "about" "blog" "talks" "publications" }}
+      {{ with site.GetPage (printf "/%s" .) }}<a href="{{ .RelPermalink }}" {{ if eq $.Section .Section }}class="active"{{ end }}>{{ .Title }}</a>{{ end }}
     {{ end }}
-    {{ range $.Translations }}<a class="lang" href="{{ .RelPermalink }}" hreflang="{{ .Lang }}">{{ .Language.LanguageName }}</a>{{ end }}
-    {{ if not $.Translations }}{{ range site.Home.Translations }}<a class="lang" href="{{ .RelPermalink }}">{{ .Language.LanguageName }}</a>{{ end }}{{ end }}
-    <button id="theme" aria-label="Modo claro/oscuro"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20V2z"/><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+    <div class="dropdown{{ if in (slice "teaching" "certifications") $.Section }} active{{ end }}">
+      <button class="drop-btn" type="button">{{ i18n "teaching_menu" }} <span aria-hidden="true">▾</span></button>
+      <div class="drop-menu">
+        {{ with site.GetPage "/teaching" }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
+        {{ with site.GetPage "/certifications" }}<a href="{{ .RelPermalink }}">{{ .Title | replaceRE ", becas y premios|, grants and awards" "" }}</a>{{ end }}
+      </div>
+    </div>
+    {{ with site.GetPage "/projects" }}<a href="{{ .RelPermalink }}" {{ if eq $.Section .Section }}class="active"{{ end }}>{{ .Title }}</a>{{ end }}
+    <span class="nav-tools">
+    {{ $tr := $.Translations }}{{ if not $tr }}{{ $tr = site.Home.Translations }}{{ end }}
+    {{ range $tr }}<a class="icon-btn lang" href="{{ .RelPermalink }}" hreflang="{{ .Lang }}" title="{{ .Language.LanguageName }}">{{ partial "icons.html" "globe" }}<span>{{ .Language.LanguageName }}</span></a>{{ end }}
+    <button id="theme" class="icon-btn" aria-label="{{ i18n "toggle_theme" }}" title="{{ i18n "toggle_theme" }}">{{ partial "icons.html" "moon" }}</button>
+    </span>
   </nav>
 </header>
