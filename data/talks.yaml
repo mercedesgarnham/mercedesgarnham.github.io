@@ -50,6 +50,7 @@
   year: 2024
   location: Universidad Nacional de La Plata, Argentina
   abstracts: https://zenodo.org/records/14194637
+  poster: files/talks/2024-9sajib-poster.pdf
 - title_es: 'New horizons in TDR Targets: Machine learning models for drug repurposing'
   title_en: 'New horizons in TDR Targets: Machine learning models for drug repurposing'
   type: poster
@@ -68,17 +69,20 @@
   event: Explainable AI in Biology, Wellcome Genome Campus
   year: 2024
   location: Hinxton, Cambridge, UK (virtual)
+  poster: files/talks/2024-xai-genomics-poster.pdf
 - title_es: Exploring Explainable AI (XAI) in Genomics
   title_en: Exploring Explainable AI (XAI) in Genomics
   type: poster
   event: Genome Informatics, Wellcome Genome Campus
   year: 2024
   location: Hinxton, Cambridge, UK
+  poster: files/talks/2024-xai-genomics-poster.pdf
 - title_es: Exploring Explainable AI (XAI) in Genomics
   title_en: Exploring Explainable AI (XAI) in Genomics
   type: poster
   event: XIV Congreso de la Asociación Argentina de Bioinformática y Biología Computacional (A2B2C)
   year: 2024
+  poster: files/talks/2024-xai-genomics-poster.pdf
 - title_es: 'Computational repositioning of bioactive compounds from large chemogenomic screens: identification of conserved druggable modules between yeasts and trypanosomes'
   title_en: 'Computational repositioning of bioactive compounds from large chemogenomic screens: identification of conserved druggable modules between yeasts and trypanosomes'
   type: poster
