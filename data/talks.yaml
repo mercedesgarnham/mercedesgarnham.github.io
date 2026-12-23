@@ -123,6 +123,7 @@
   event: 6° Simposio Argentino de Jóvenes Investigadores en Bioinformática (6SAJIB)
   year: 2021
   poster: files/talks/2021-6sajib-poster-covid.pdf
+  abstracts: https://zenodo.org/records/7266007
 - title_es: Estudio epidemiológico de cáncer y COVID-19 en un área suburbana densamente poblada
   title_en: Epidemiological study of cancer and COVID-19 in a densely populated suburban area
   type: poster
