@@ -15,6 +15,7 @@
       </div>
     </div>
     {{ with site.GetPage "/projects" }}<a href="{{ .RelPermalink }}" {{ if eq $.Section .Section }}class="active"{{ end }}>{{ .Title }}</a>{{ end }}
+    {{ with site.GetPage "/contact" }}<a href="{{ .RelPermalink }}" {{ if eq $.Section .Section }}class="active"{{ end }}>{{ .Title }}</a>{{ end }}
     <span class="nav-tools">
     {{ $tr := $.Translations }}{{ if not $tr }}{{ $tr = site.Home.Translations }}{{ end }}
     {{ range $tr }}<a class="icon-btn lang" href="{{ .RelPermalink }}" hreflang="{{ .Lang }}" title="{{ .Language.LanguageName }}">{{ partial "icons.html" "globe" }}<span>{{ .Language.LanguageName }}</span></a>{{ end }}

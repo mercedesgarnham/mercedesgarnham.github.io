@@ -15,6 +15,8 @@ disableKinds = ["taxonomy", "term"]
   github = "https://github.com/mercedesgarnham"
   linkedin = "https://www.linkedin.com/in/mercedes-didier-garnham/"
   twitter = "https://twitter.com/MMDidierGarnham"
+  # Formulario de contacto (FormSubmit). Tras activarlo se puede reemplazar por el alias que manda FormSubmit.
+  contact_email = "mercedesdidiergarnham@gmail.com"
 
 [languages]
   [languages.es]

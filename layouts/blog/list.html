@@ -1,0 +1,10 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>{{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
+{{ .Content }}
+{{ range .Pages.ByDate.Reverse }}{{ partial "post-item.html" . }}{{ end }}
+{{ with site.Data.press }}{{ $l := site.Language.Lang }}
+<h2>{{ i18n "elsewhere" }}</h2>
+<p class="meta">{{ i18n "elsewhere_lead" }}</p>
+<ul class="timeline">{{ range . }}<li><span class="year">{{ with .date }}{{ substr . 0 7 }}{{ end }}</span><div><a href="{{ .url }}"><strong>{{ partial "loc" (dict "i" . "f" "title" "l" $l) }}</strong></a> ↗<br><span class="meta">{{ .outlet }}</span></div></li>{{ end }}</ul>
+{{ end }}
+{{ end }}

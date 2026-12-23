@@ -2,39 +2,64 @@
 - name: "11° Simposio Argentino de Jóvenes Investigadores en Bioinformática (11SAJIB)"
   place: "UNNOBA, Pergamino"
   date: "29-30 oct 2026"
+  url: "https://rsg-argentina.netlify.app/talk/11sajib/"
+
 - name: "10° Simposio Argentino de Jóvenes Investigadores en Bioinformática (10SAJIB)"
   place: "Universidad Nacional de Rafaela, Santa Fe"
   date: "9-10 oct 2025"
+  url: "https://rsg-argentina.netlify.app/talk/10sajib/"
+
 - name: "2° Simposio de Estudiantes Hispanohablantes de Bioinformática y Biología Computacional (2SEH2Bioinfo)"
   place: "Virtual"
   date: "1-2 abr 2025"
+  url: "https://seh2bioinfo.netlify.app/talk/2seh2bioinfo/"
+
 - name: "9° Simposio Argentino de Jóvenes Investigadores en Bioinformática (9SAJIB)"
   place: "Universidad Nacional de La Plata"
   date: "5-6 nov 2024"
+  url: "https://rsg-argentina.netlify.app/talk/9sajib/"
+
 - name: "8° Simposio Argentino de Jóvenes Investigadores en Bioinformática (8SAJIB)"
   place: "Híbrido / Hybrid"
   date: "2-3 ago 2023"
+  url: "https://rsg-argentina.netlify.app/talk/8sajib/"
+
 - name: "3° Congreso de Women in Bioinformatics and Data Science LA"
   place: "Virtual"
   date: "20-23 sep 2022"
+  url: "https://wbds.la/"
+
 - name: "7° Simposio Argentino de Jóvenes Investigadores en Bioinformática (7SAJIB)"
   place: "Híbrido / Hybrid"
   date: "5-6 oct 2022"
+  url: "https://rsg-argentina.netlify.app/talk/7sajib/"
+
 - name: "1° Simposio de Estudiantes Hispanohablantes de Bioinformática y Biología Computacional (SEH2Bioinfo)"
   place: "Virtual"
   date: "2-3 jun 2022"
+  url: "https://seh2bioinfo.netlify.app/talk/1seh2bioinfo/"
+
 - name: "2° Congreso de Women in Bioinformatics and Data Science LA"
   place: "Virtual"
   date: "2021"
+  url: "https://wbds.la/"
+
 - name: "6° Simposio Argentino de Jóvenes Investigadores en Bioinformática (6SAJIB)"
   place: "Virtual"
   date: "1-3 sep 2021"
+  url: "https://rsg-argentina.netlify.app/talk/6sajib/"
+
 - name: "1° Congreso de Women in Bioinformatics and Data Science LA (equipo técnico y moderación)"
   place: "Virtual"
   date: "21-24 sep 2020"
+  url: "https://wbds.la/"
+
 - name: "5° Simposio Argentino de Jóvenes Investigadores en Bioinformática (5SAJIB)"
   place: "Virtual"
   date: "12-14 ago 2020"
+  url: "https://rsg-argentina.netlify.app/talk/5sajib/"
+
 - name: "4° Simposio Argentino de Jóvenes Investigadores en Bioinformática (4SAJIB)"
   place: "Universidad Nacional de Quilmes"
   date: "1-2 jul 2019"
+  url: "https://rsg-argentina.netlify.app/talk/4sajib/"

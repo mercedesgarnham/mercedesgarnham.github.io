@@ -2,7 +2,7 @@
 {{ with site.Data.research }}<h2>{{ i18n "research" }}</h2>
 <div class="cards">{{ range . }}
 <div class="card img-card">
-  {{ with .img }}<div class="card-img"><img src="{{ . | relURL }}" alt="" loading="lazy"></div>{{ end }}
+  {{ if .img }}<div class="card-img"><img src="{{ .img | relURL }}"{{ with .pos }} style="object-position:{{ . | safeCSS }}"{{ end }} alt="" loading="lazy"></div>{{ end }}
   <h3>{{ with .url }}<a href="{{ . }}">{{ end }}{{ partial "loc" (dict "i" . "f" "name" "l" $l) }}{{ if .url }}</a>{{ end }}</h3>
   <p class="meta">{{ .years }}</p>
   <p>{{ partial "loc" (dict "i" . "f" "description" "l" $l) }}</p>
@@ -20,7 +20,7 @@
 </a>
 {{ end }}</div>
 {{ with site.Data.events }}<h2>{{ i18n "events" }}</h2>
-<ul class="timeline">{{ range . }}<li><span class="year">{{ .date }}</span><div><strong>{{ .name }}</strong><br><span class="meta">{{ .place }}</span></div></li>{{ end }}</ul>{{ end }}
+<ul class="timeline">{{ range . }}<li><span class="year">{{ .date }}</span><div><strong>{{ with .url }}<a href="{{ . }}">{{ end }}{{ .name }}{{ if .url }}</a>{{ end }}</strong><br><span class="meta">{{ .place }}</span></div></li>{{ end }}</ul>{{ end }}
 <h2>{{ i18n "all_repos" }}</h2>
 <div class="cards">{{ range site.Data.repos }}
 <div class="card img-card"><a class="card-img" href="{{ .url }}"><img src="https://opengraph.githubassets.com/1/{{ replace .url "https://github.com/" "" }}" alt="" loading="lazy"></a><h3><a href="{{ .url }}">{{ .name }}</a></h3><p>{{ partial "loc" (dict "i" . "f" "description" "l" $l) }}</p><p class="meta">{{ .language }}</p>
