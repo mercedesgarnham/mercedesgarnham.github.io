@@ -141,3 +141,6 @@ a.card:hover{box-shadow:0 10px 24px rgba(43,33,24,.08)}
 .career .rm-study .rm-card{border-left-color:#8a9a5b}.career .rm-teaching .rm-card{border-left-color:#b5651d}.career .rm-award .rm-card{border-left-color:var(--accent)}
 .rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}.rv.in{opacity:1;transform:none}
 @media(max-width:600px){.timeline li{flex-direction:column;gap:.2rem}.timeline .year{flex:none}}
+.card-img.contain{background:#fff}.card-img.contain img{object-fit:contain;padding:.6rem}
+.section-card.img-card{padding-top:0}.section-card .sc-num{position:static;display:block;margin:.2rem 1.2rem 0}.section-card .sc-arrow{top:auto;bottom:1rem}
+.section-card .card-img{aspect-ratio:16/9}

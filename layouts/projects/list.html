@@ -1,14 +1,19 @@
 {{ define "main" }}{{ partial "section-head.html" . }}{{ $l := site.Language.Lang }}
 {{ with site.Data.research }}<h2>{{ i18n "research" }}</h2>
 <div class="cards">{{ range . }}
-{{ $inner := printf "<h3>%s</h3><p class=\"meta\">%s</p><p>%s</p>" (partial "loc" (dict "i" . "f" "name" "l" $l)) .years (partial "loc" (dict "i" . "f" "description" "l" $l)) | safeHTML }}
-{{ if .url }}<a class="card" href="{{ .url }}">{{ $inner }}</a>{{ else }}<div class="card">{{ $inner }}</div>{{ end }}
+<div class="card img-card">
+  {{ with .img }}<div class="card-img"><img src="{{ . | relURL }}" alt="" loading="lazy"></div>{{ end }}
+  <h3>{{ with .url }}<a href="{{ . }}">{{ end }}{{ partial "loc" (dict "i" . "f" "name" "l" $l) }}{{ if .url }}</a>{{ end }}</h3>
+  <p class="meta">{{ .years }}</p>
+  <p>{{ partial "loc" (dict "i" . "f" "description" "l" $l) }}</p>
+  {{ if or .url .video }}<p class="links">{{ with .url }}<a class="btn small" href="{{ . }}">Web</a>{{ end }}{{ with .video }} <a class="btn small primary" href="{{ . }}">▶ {{ i18n "video" }}</a>{{ end }}</p>{{ end }}
+</div>
 {{ end }}</div>{{ end }}
 <h2>{{ i18n "communities" }}</h2>
 <div class="cards">
 {{ range site.Data.projects }}
 <a class="card img-card" href="{{ .url }}">
-  <div class="card-img">{{ with .img }}<img src="{{ . | relURL }}" alt="" loading="lazy">{{ else }}<span class="thumb-ph">{{ substr .name 0 1 }}</span>{{ end }}</div>
+  <div class="card-img{{ if .contain }} contain{{ end }}">{{ with .img }}<img src="{{ . | relURL }}" alt="" loading="lazy">{{ else }}<span class="thumb-ph">{{ substr .name 0 1 }}</span>{{ end }}</div>
   <h3>{{ .name }}</h3>
   <p>{{ partial "loc" (dict "i" . "f" "description" "l" $l) }}</p>
   {{ with .tags }}<ul class="tags small">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}

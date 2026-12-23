@@ -3,7 +3,7 @@
 {{ if not $items }}{{ partial "empty.html" . }}{{ end }}
 <div class="cards">
 {{ range $items }}
-<article class="card">
+<article class="card img-card">{{ with .img }}<div class="card-img"><img src="{{ . | relURL }}" alt="" loading="lazy"></div>{{ end }}
   <span class="badge">{{ i18n (cond (eq .type "workshop") "workshop" "course") }}</span>
   <h3>{{ partial "loc" (dict "i" . "f" "title" "l" $l) }}</h3>
   <p class="meta">{{ .institution }} · {{ .year }}{{ with .hours }} · {{ . }} {{ i18n "hours" }}{{ end }}</p>

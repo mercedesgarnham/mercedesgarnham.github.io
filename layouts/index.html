@@ -33,7 +33,7 @@
 </section>
 <section class="cards sections">
   {{ range slice "talks" "publications" "teaching" "certifications" "projects" }}
-    {{ $k := . }}{{ with site.GetPage (printf "/%s" .) }}<a class="card section-card reveal" href="{{ .RelPermalink }}"><span class="sc-num">{{ index (dict "talks" "01" "publications" "02" "teaching" "03" "certifications" "04" "projects" "05") $k }}</span><h3>{{ .Title }}</h3><p>{{ .Description }}</p><span class="sc-arrow">→</span></a>{{ end }}
+    {{ $k := . }}{{ with site.GetPage (printf "/%s" .) }}<a class="card section-card img-card reveal" href="{{ .RelPermalink }}"><div class="card-img"><img src="{{ index (dict "talks" "img/fotos/tdr-targets-jornadas.jpg" "publications" "img/fotos/laboratorio.jpg" "teaching" "img/blog/comunidad/10sajib-taller.jpg" "certifications" "img/blog/comunidad/9sajib-talleres.jpg" "projects" "img/blog/comunidad/9sajib-grupo.jpg") $k | relURL }}" alt="" loading="lazy"></div><span class="sc-num">{{ index (dict "talks" "01" "publications" "02" "teaching" "03" "certifications" "04" "projects" "05") $k }}</span><h3>{{ .Title }}</h3><p>{{ .Description }}</p><span class="sc-arrow">→</span></a>{{ end }}
   {{ end }}
 </section>
 {{ with site.GetPage "/blog" }}
