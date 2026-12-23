@@ -3,6 +3,7 @@
 # video: link a YouTube; materials: slides o repositorio
 - title_es: "Bioinformática aplicada al análisis de estructura, interacciones y diseño de proteínas"
   title_en: "Bioinformatics applied to the analysis of protein structure, interactions and design"
+  img: "img/cursos/estructura.jpg"
   type: course
   institution: "UNSAM"
   year: "2024 · 2026"
@@ -12,6 +13,7 @@
   page: "https://bioinformatica-iib.github.io/estructural/"
 - title_es: "Del genoma al transcriptoma: fundamentos y herramientas computacionales"
   title_en: "From genome to transcriptome: fundamentals and computational tools"
+  img: "img/cursos/omicas.jpg"
   type: course
   institution: "UNSAM"
   year: "2025"
@@ -21,6 +23,7 @@
   page: "https://mercedesgarnham.github.io/Curso-Omicas-UNSAM/"
 - title_es: "Quimioinformática en Python"
   title_en: "Chemoinformatics in Python"
+  img: "img/cursos/quimio.jpg"
   type: course
   institution: "UNSAM"
   year: "2023 · 2025"
@@ -30,6 +33,7 @@
   page: "https://bioinformatica-iib.github.io/quimioinformatica/"
 - title_es: "¿Cómo investigar? Edición Inteligencia Artificial"
   title_en: "How to do research? Artificial Intelligence edition"
+  img: "img/cursos/ia.jpg"
   type: course
   institution: "UNSAM"
   year: "2024 · 2025"
@@ -38,6 +42,7 @@
   description_en: "Instructor and coordinator. Undergraduate and graduate course (February 2024 and February 2025)."
 - title_es: "Genómica Aplicada"
   title_en: "Applied Genomics"
+  img: "img/cursos/genomica.jpg"
   type: course
   institution: "FCEN - Universidad de Buenos Aires"
   year: "2024 · 2025"
@@ -46,6 +51,7 @@
   description_en: "Guest instructor. In-person undergraduate and graduate course."
 - title_es: "Prácticas de programación efectiva"
   title_en: "Effective programming practices"
+  img: "img/cursos/practicas.jpg"
   type: workshop
   institution: "RSG Argentina / BioDev Network"
   year: "2025"
@@ -57,6 +63,7 @@
   page: "https://rsg-argentina.netlify.app/workshops/practicas_programacion_efectiva/"
 - title_es: "Habilidades de presentación efectivas"
   title_en: "Effective presentation skills"
+  img: "img/cursos/presentacion.jpg"
   type: workshop
   institution: "RSG Argentina / BioDev Network"
   year: "2025"
@@ -67,6 +74,7 @@
   page: "https://rsg-argentina.netlify.app/workshops/habilidades_presentacion_efectiva/"
 - title_es: "Gestión de proyectos bioinformáticos y buenas prácticas en GitHub"
   title_en: "Bioinformatics project management and GitHub best practices"
+  img: "img/blog/comunidad/gestion-proyectos.jpg"
   type: workshop
   institution: "RSG Argentina"
   year: "2026"
@@ -76,6 +84,7 @@
   page: "https://rsg-argentina.netlify.app/workshops/gestion_de_proyectos_bioinformaticos/"
 - title_es: "Del FASTQ al resultado biológico: un recorrido completo por RNA-seq"
   title_en: "From FASTQ to biological results: a complete walkthrough of RNA-seq"
+  img: "img/cursos/rnaseq.jpg"
   type: workshop
   institution: "RSG Argentina"
   year: "2026"
@@ -84,6 +93,7 @@
   description_en: "Organizer of the virtual workshop (20 October 2026)."
 - title_es: "Introducción práctica a Nextflow"
   title_en: "Practical introduction to Nextflow"
+  img: "img/blog/comunidad/nextflow.jpg"
   type: workshop
   institution: "RSG Argentina / BioDev Network"
   year: "2025"
@@ -94,6 +104,7 @@
   page: "https://rsg-argentina.netlify.app/workshops/nextflow/"
 - title_es: "Ciclo de talleres de bioinformática (Bash, Python, R, Git)"
   title_en: "Bioinformatics workshop series (Bash, Python, R, Git)"
+  img: "img/cursos/ciclo.jpg"
   type: workshop
   institution: "RSG Argentina"
   year: "2024 -"
