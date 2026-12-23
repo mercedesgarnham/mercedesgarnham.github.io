@@ -15,10 +15,11 @@
   <h3>{{ partial "loc" (dict "i" . "f" "title" "l" $l) }}</h3>
   <p class="meta">{{ with .event_url }}<a href="{{ . }}">{{ end }}{{ .event }}{{ if .event_url }}</a>{{ end }}{{ with .location }} · {{ . }}{{ end }}</p>
   {{ with partial "loc" (dict "i" . "f" "abstract" "l" $l) }}<p>{{ . }}</p>{{ end }}
-  {{ if or .slides .poster .video }}<div class="links">
+  {{ if or .slides .poster .video .abstracts }}<div class="links">
     {{ with .slides }}<a class="btn" href="{{ partial "link.html" . }}">{{ i18n "slides" }}</a>{{ end }}
     {{ with .poster }}<a class="btn" href="{{ partial "link.html" . }}">{{ i18n "poster" }}</a>{{ end }}
     {{ with .video }}<a class="btn primary" href="{{ . }}">▶ {{ i18n "video" }}</a>{{ end }}
+    {{ with .abstracts }}<a class="btn" href="{{ partial "link.html" . }}">{{ i18n "abstracts" }}</a>{{ end }}
   </div>{{ end }}
 </article>
 {{ end }}

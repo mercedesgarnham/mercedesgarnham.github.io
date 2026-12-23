@@ -3,21 +3,28 @@
 # year es obligatorio; date (AAAA-MM-DD) es opcional.
 # slides / poster: subí el PDF a static/files/talks/ y poné "files/talks/archivo.pdf", o un link externo.
 # video: link de YouTube u otro.
+# abstracts: link al libro de resúmenes del congreso.
 - title_es: 'Cuando la IA no alcanza: estrategias de priorización química en enfermedades desatendidas'
   title_en: 'When AI is not enough: chemical prioritisation strategies for neglected diseases'
   type: invited
   event: II Jornadas Rioplatenses de Química Medicinal
   year: 2026
+  slides: files/talks/2026-jrqm-charla-invitada.pdf
+  abstracts: https://2jrqm.exactas.uba.ar/wp-content/uploads/2026/04/II_JRQM_2026_Libro_de_Resumenes_FINAL.pdf
 - title_es: 'TDR Targets v7: actualización de la red multicapa y modernización de algoritmos computacionales'
   title_en: 'TDR Targets v7: multilayer network upgrade and modernisation of computational algorithms'
   type: oral
   event: XXXVI Reunión Anual de la Sociedad Argentina de Protozoología (SAP)
   year: 2026
+  slides: files/talks/2026-sap-tdr-targets-v7.pdf
+  abstracts: https://protozoologia.org.ar/data/revistas/Parasitus-Vol-5-2026.pdf
 - title_es: Development of an enzymatic Rate-of-Kill assay for testing candidate efficacy against Trypanosoma cruzi
   title_en: Development of an enzymatic Rate-of-Kill assay for testing candidate efficacy against Trypanosoma cruzi
   type: poster
   event: XXXVI Reunión Anual de la Sociedad Argentina de Protozoología (SAP)
   year: 2026
+  poster: files/talks/2026-sap-poster-rate-of-kill.pdf
+  abstracts: https://protozoologia.org.ar/data/revistas/Parasitus-Vol-5-2026.pdf
 - title_es: 'Dando vida a los datos: Python en bioinformática'
   title_en: 'Bringing data to life: Python in bioinformatics'
   type: talk
@@ -28,29 +35,33 @@
   event_url: https://eventos.python.org.ar/events/pyday-hurlingham-2024/
   abstract_es: 'Cómo Python se convirtió en una herramienta fundamental en bioinformática: desde la manipulación de secuencias genéticas hasta la visualización de datos complejos, con ejemplos prácticos.'
   abstract_en: How Python became a core tool in bioinformatics, from handling genetic sequences to visualizing complex data, with hands-on examples.
-  slides: https://drive.google.com/file/d/13N3f72GC7HWARrXwyjouRDV1KZIEGYDN/view?usp=drive_link
+  slides: files/talks/2024-pyday-hurlingham.pdf
   video: https://www.youtube.com/watch?v=CLCCuon2o9I
 - title_es: Identification of the antifungal agents AR-12 and Fosmanogepix as anti-Trypanosoma cruzi drugs through fluorogenic beta-galactosidase phenotypic screening
   title_en: Identification of the antifungal agents AR-12 and Fosmanogepix as anti-Trypanosoma cruzi drugs through fluorogenic beta-galactosidase phenotypic screening
   type: poster
   event: XXVII Congress of the Latin American Federation of Parasitology (FLAP)
   year: 2024
+  abstracts: https://protozoologia.org.ar/data/revistas/PARASITUS_vol-3_2024.pdf
 - title_es: Evaluation of Machine Learning Models for Predicting Drug-Protein Interaction Bioactivities
   title_en: Evaluation of Machine Learning Models for Predicting Drug-Protein Interaction Bioactivities
   type: poster
   event: 9° Simposio Argentino de Jóvenes Investigadores en Bioinformática (9SAJIB)
   year: 2024
   location: Universidad Nacional de La Plata, Argentina
+  abstracts: https://zenodo.org/records/14194637
 - title_es: 'New horizons in TDR Targets: Machine learning models for drug repurposing'
   title_en: 'New horizons in TDR Targets: Machine learning models for drug repurposing'
   type: poster
   event: Jornadas Científico-Tecnológicas UNSAM 2024
   year: 2024
+  slides: files/talks/2024-unsam-tdr-targets.pdf
 - title_es: 'New horizons in TDR Targets: Machine learning models for drug repurposing'
   title_en: 'New horizons in TDR Targets: Machine learning models for drug repurposing'
   type: poster
   event: I Jornadas Rioplatenses de Química Medicinal
   year: 2024
+  poster: files/talks/2024-jrqm-poster-tdr-targets.pdf
 - title_es: Exploring Explainable AI (XAI) in Genomics
   title_en: Exploring Explainable AI (XAI) in Genomics
   type: poster
@@ -74,16 +85,19 @@
   event: Practical Aspects of Drug Discovery
   year: 2023
   location: Campinas, Brasil
+  poster: files/talks/2023-pdd-brasil-poster.pdf
 - title_es: 'Computational repositioning of bioactive compounds from large chemogenomic screens: identification of conserved druggable modules between yeasts and trypanosomes'
   title_en: 'Computational repositioning of bioactive compounds from large chemogenomic screens: identification of conserved druggable modules between yeasts and trypanosomes'
   type: poster
   event: XXI Simposio Internacional Mundo Sano
   year: 2023
+  poster: files/talks/2023-mundo-sano-poster.pdf
 - title_es: Combining machine learning models and 3D conformational structure to prioritize novel leads against Trypanosoma cruzi from a chromane scaffold library
   title_en: Combining machine learning models and 3D conformational structure to prioritize novel leads against Trypanosoma cruzi from a chromane scaffold library
   type: poster
   event: XXXIV Reunión Anual de la Sociedad Argentina de Protozoología (SAP)
   year: 2023
+  poster: files/talks/2023-sap-poster-cromanos.pdf
 - title_es: 'Computational repositioning of bioactive compounds from large chemogenomic screens: identification of conserved druggable modules between yeasts and trypanosomes'
   title_en: 'Computational repositioning of bioactive compounds from large chemogenomic screens: identification of conserved druggable modules between yeasts and trypanosomes'
   type: oral
@@ -91,6 +105,8 @@
   year: 2022
   award_es: Mención a mejor póster
   award_en: Best poster mention
+  slides: files/talks/2022-sap-oral.pdf
+  poster: files/talks/2022-sap-poster.pdf
 - title_es: Aplicación de Machine Learning para predecir el diagnóstico de COVID-19 a partir de patrones sintomatológicos
   title_en: Machine Learning application to predict the diagnosis of COVID-19 based on symptomatological patterns
   type: oral
