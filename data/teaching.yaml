@@ -42,7 +42,7 @@
   description_en: "Instructor and coordinator. Undergraduate and graduate course (February 2024 and February 2025)."
 - title_es: "Genómica Aplicada"
   title_en: "Applied Genomics"
-  img: "img/cursos/genomica.jpg"
+  img: "img/blog/comunidad/talleres2025.jpg"
   type: course
   institution: "FCEN - Universidad de Buenos Aires"
   year: "2024 · 2025"
@@ -52,6 +52,7 @@
 - title_es: "Prácticas de programación efectiva"
   title_en: "Effective programming practices"
   img: "img/cursos/practicas.jpg"
+  pos: "center 27%"
   type: workshop
   institution: "RSG Argentina / BioDev Network"
   year: "2025"
@@ -82,26 +83,6 @@
   description_es: "Taller virtual dictado junto a Juan Pablo Bracho (29 de septiembre de 2026): estructura de proyectos, Markdown, Git y GitHub."
   description_en: "Online workshop co-taught with Juan Pablo Bracho (29 September 2026): project structure, Markdown, Git and GitHub."
   page: "https://rsg-argentina.netlify.app/workshops/gestion_de_proyectos_bioinformaticos/"
-- title_es: "Del FASTQ al resultado biológico: un recorrido completo por RNA-seq"
-  title_en: "From FASTQ to biological results: a complete walkthrough of RNA-seq"
-  img: "img/cursos/rnaseq.jpg"
-  type: workshop
-  institution: "RSG Argentina"
-  year: "2026"
-  hours: 4
-  description_es: "Organizadora del taller virtual (20 de octubre de 2026)."
-  description_en: "Organizer of the virtual workshop (20 October 2026)."
-- title_es: "Introducción práctica a Nextflow"
-  title_en: "Practical introduction to Nextflow"
-  img: "img/blog/comunidad/nextflow.jpg"
-  type: workshop
-  institution: "RSG Argentina / BioDev Network"
-  year: "2025"
-  hours: 4
-  description_es: "Coordinadora del taller (julio 2025)."
-  description_en: "Workshop coordinator (July 2025)."
-  video: "https://www.youtube.com/watch?v=ekc6eEQzPcQ"
-  page: "https://rsg-argentina.netlify.app/workshops/nextflow/"
 - title_es: "Ciclo de talleres de bioinformática (Bash, Python, R, Git)"
   title_en: "Bioinformatics workshop series (Bash, Python, R, Git)"
   img: "img/cursos/ciclo.jpg"

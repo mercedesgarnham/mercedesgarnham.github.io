@@ -141,6 +141,7 @@
   event: 1° Congreso de Women in Bioinformatics and Data Science LA
   year: 2020
   poster: files/talks/2020-wbds-poster.pdf
+  video: "https://www.youtube.com/watch?v=qXgXdUhD1xk&list=PLZhNxFPjwTi7oGQaNTYseyEkGALyiTukb"
 - title_es: 'Computational repositioning of bioactive compounds: identification of conserved druggable modules between yeasts and trypanosomes'
   title_en: 'Computational repositioning of bioactive compounds: identification of conserved druggable modules between yeasts and trypanosomes'
   type: poster

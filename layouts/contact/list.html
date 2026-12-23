@@ -1,0 +1,17 @@
+{{ define "main" }}
+{{ partial "section-head.html" . }}
+<form class="contact-form" action="https://formsubmit.co/{{ site.Params.contact_email }}" method="POST">
+  <input type="hidden" name="_subject" value="{{ i18n "contact_subject" }}">
+  <input type="hidden" name="_template" value="table">
+  <input type="hidden" name="_next" value="{{ .Permalink }}?enviado=1">
+  <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+  <label>{{ i18n "contact_name" }}<input type="text" name="nombre" required></label>
+  <label>{{ i18n "contact_email" }}<input type="email" name="email" required></label>
+  <label>{{ i18n "contact_message" }}<textarea name="mensaje" rows="7" required></textarea></label>
+  <button class="btn primary" type="submit">{{ i18n "contact_send" }}</button>
+  <p class="meta sent-ok" hidden>{{ i18n "contact_thanks" }}</p>
+</form>
+<p class="meta">{{ i18n "contact_also" }}</p>
+<div class="contact-social">{{ partial "social-icons.html" . }}</div>
+<script>if(location.search.includes('enviado=1'))document.querySelector('.sent-ok').hidden=false</script>
+{{ end }}
