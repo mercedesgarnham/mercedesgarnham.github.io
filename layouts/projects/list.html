@@ -1,7 +1,8 @@
 {{ define "main" }}{{ partial "section-head.html" . }}{{ $l := site.Language.Lang }}
 {{ with site.Data.research }}<h2>{{ i18n "research" }}</h2>
 <div class="cards">{{ range . }}
-<{{ if .url }}a href="{{ .url }}"{{ else }}div{{ end }} class="card"><h3>{{ partial "loc" (dict "i" . "f" "name" "l" $l) }}</h3><p class="meta">{{ .years }}</p><p>{{ partial "loc" (dict "i" . "f" "description" "l" $l) }}</p></{{ if .url }}a{{ else }}div{{ end }}>
+{{ $inner := printf "<h3>%s</h3><p class=\"meta\">%s</p><p>%s</p>" (partial "loc" (dict "i" . "f" "name" "l" $l)) .years (partial "loc" (dict "i" . "f" "description" "l" $l)) | safeHTML }}
+{{ if .url }}<a class="card" href="{{ .url }}">{{ $inner }}</a>{{ else }}<div class="card">{{ $inner }}</div>{{ end }}
 {{ end }}</div>{{ end }}
 <h2>{{ i18n "communities" }}</h2>
 <div class="cards">
@@ -15,11 +16,8 @@
 {{ with site.Data.events }}<h2>{{ i18n "events" }}</h2>
 <ul class="timeline">{{ range . }}<li><span class="year">{{ .date }}</span><div><strong>{{ .name }}</strong><br><span class="meta">{{ .place }}</span></div></li>{{ end }}</ul>{{ end }}
 <h2>{{ i18n "all_repos" }}</h2>
-<div class="cards" id="repos" data-user="{{ site.Params.github_user }}" data-updated="{{ i18n "updated" }}"><p class="empty">{{ i18n "loading" }}</p></div>
-<script>
-(async()=>{const el=document.getElementById('repos');try{
-const r=await fetch(`https://api.github.com/users/${el.dataset.user}/repos?per_page=100&sort=pushed`);const d=(await r.json()).filter(x=>!x.fork&&!x.archived);
-el.innerHTML=d.map(x=>`<a class="card" href="${x.html_url}"><h3>${x.name}</h3><p>${x.description||''}</p><p class="meta">${x.language||''}${x.stargazers_count?' · ★ '+x.stargazers_count:''} · ${el.dataset.updated} ${new Date(x.pushed_at).toLocaleDateString(document.documentElement.lang)}</p></a>`).join('');
-}catch(e){el.innerHTML=`<p><a href="https://github.com/${el.dataset.user}?tab=repositories">github.com/${el.dataset.user}</a></p>`}})();
-</script>
+<div class="cards">{{ range site.Data.repos }}
+<div class="card"><h3><a href="{{ .url }}">{{ .name }}</a></h3><p>{{ partial "loc" (dict "i" . "f" "description" "l" $l) }}</p><p class="meta">{{ .language }}</p>
+<p class="links"><a class="btn small" href="{{ .url }}">GitHub</a>{{ with .app }} <a class="btn small" href="{{ . }}">App</a>{{ end }}</p></div>
+{{ end }}</div>
 {{ end }}

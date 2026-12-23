@@ -1,14 +1,15 @@
 # Cursos dictados / Courses taught
 # type: course | workshop
 # video: link a YouTube; materials: slides o repositorio
-- title_es: "Bioinformática: herramientas para el análisis de estructura, desorden e interacciones de proteínas"
-  title_en: "Bioinformatics tools for the analysis of protein structure, disorder and interactions"
+- title_es: "Bioinformática aplicada al análisis de estructura, interacciones y diseño de proteínas"
+  title_en: "Bioinformatics applied to the analysis of protein structure, interactions and design"
   type: course
   institution: "UNSAM"
   year: "2024 · 2026"
   hours: 80
   description_es: "Curso de grado y posgrado."
   description_en: "Undergraduate and graduate course."
+  page: "https://bioinformatica-iib.github.io/estructural/"
 - title_es: "Del genoma al transcriptoma: fundamentos y herramientas computacionales"
   title_en: "From genome to transcriptome: fundamentals and computational tools"
   type: course
@@ -17,6 +18,7 @@
   hours: 36
   description_es: "Docente y coordinadora. Modalidad híbrida (noviembre-diciembre 2025)."
   description_en: "Instructor and coordinator. Hybrid format (November-December 2025)."
+  page: "https://mercedesgarnham.github.io/Curso-Omicas-UNSAM/"
 - title_es: "Quimioinformática en Python"
   title_en: "Chemoinformatics in Python"
   type: course
@@ -25,6 +27,7 @@
   hours: "40-52"
   description_es: "Curso de grado y posgrado."
   description_en: "Undergraduate and graduate course."
+  page: "https://bioinformatica-iib.github.io/quimioinformatica/"
 - title_es: "¿Cómo investigar? Edición Inteligencia Artificial"
   title_en: "How to do research? Artificial Intelligence edition"
   type: course
@@ -62,6 +65,14 @@
   description_en: "Workshop from the professional skills block (June 2025)."
   materials: "https://drive.google.com/file/d/1Dw1B5g7WPrYxPrRVhZXKRkxf1G0dGVUr/view?usp=sharing"
   page: "https://rsg-argentina.netlify.app/workshops/habilidades_presentacion_efectiva/"
+- title_es: "Del FASTQ al resultado biológico: un recorrido completo por RNA-seq"
+  title_en: "From FASTQ to biological results: a complete walkthrough of RNA-seq"
+  type: workshop
+  institution: "RSG Argentina"
+  year: "2026"
+  hours: 4
+  description_es: "Organizadora del taller virtual (20 de octubre de 2026)."
+  description_en: "Organizer of the virtual workshop (20 October 2026)."
 - title_es: "Introducción práctica a Nextflow"
   title_en: "Practical introduction to Nextflow"
   type: workshop
