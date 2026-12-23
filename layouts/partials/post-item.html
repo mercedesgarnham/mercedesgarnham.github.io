@@ -1,0 +1,6 @@
+<article class="item">
+  <time>{{ .Date | time.Format ":date_long" }}</time>
+  <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+  <p>{{ .Summary | plainify | truncate 220 }}</p>
+  {{ with .Params.tags }}<ul class="tags small">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
+</article>

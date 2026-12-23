@@ -1,0 +1,30 @@
+organization:
+  name: "IIBIO-CONICET · Universidad Nacional de San Martín"
+  url: "https://www.trypanosomatics.org/"
+interests_es: ["Quimiogenómica", "Reposicionamiento de fármacos", "Enfermedad de Chagas", "IA explicable en genómica", "Divulgación de la bioinformática"]
+interests_en: ["Chemogenomics", "Drug repurposing", "Chagas disease", "Explainable AI in genomics", "Bioinformatics outreach"]
+education:
+  - degree_es: "Investigadora posdoctoral"
+    degree_en: "Postdoctoral researcher"
+    institution: "UNSAM · TDR Targets v7"
+    year: "2026 -"
+  - degree_es: "Doctorado en Biología Molecular y Biotecnología"
+    degree_en: "PhD in Molecular Biology and Biotechnology"
+    institution: "Universidad Nacional de San Martín"
+    year: "2021 - 2026"
+  - degree_es: "Licenciatura en Biotecnología"
+    degree_en: "BSc in Biotechnology"
+    institution: "Universidad Nacional de Hurlingham"
+    year: "2017 - 2021"
+roles:
+  - role_es: "Social Media Editor, revista Parasitology (Cambridge University Press)"
+    role_en: "Social Media Editor, Parasitology journal (Cambridge University Press)"
+    years: "2024 -"
+    url: "https://www.cambridge.org/core/blog/2025/08/12/meet-the-editors-qa-with-mercedes-didier-garnham-social-media-editor-for-parasitology/"
+  - role_es: "RSG Argentina (ISCB): tesorera; antes presidenta y vicepresidenta"
+    role_en: "RSG Argentina (ISCB): treasurer; formerly president and vice-president"
+    years: "2018 -"
+    url: "https://rsg-argentina.netlify.app/"
+  - role_es: "Miembro de RSTMH"
+    role_en: "RSTMH member"
+    years: "2025 -"

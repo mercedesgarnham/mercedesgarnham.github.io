@@ -1,0 +1,16 @@
+{{ $home := site.Home }}
+<header class="nav">
+  <a class="brand" href="{{ $home.RelPermalink }}">Mercedes Didier Garnham</a>
+  <input type="checkbox" id="menu-toggle" aria-label="Menu">
+  <label for="menu-toggle" class="burger">☰</label>
+  <nav>
+    {{ range slice "blog" "talks" "publications" "teaching" "certifications" "projects" }}
+      {{ with site.GetPage (printf "/%s" .) }}
+        <a href="{{ .RelPermalink }}" {{ if eq $.Section .Section }}class="active"{{ end }}>{{ .Title | replaceRE ", becas y premios|, grants and awards" "" }}</a>
+      {{ end }}
+    {{ end }}
+    {{ range $.Translations }}<a class="lang" href="{{ .RelPermalink }}" hreflang="{{ .Lang }}">{{ .Language.LanguageName }}</a>{{ end }}
+    {{ if not $.Translations }}{{ range site.Home.Translations }}<a class="lang" href="{{ .RelPermalink }}">{{ .Language.LanguageName }}</a>{{ end }}{{ end }}
+    <button id="theme" aria-label="Modo claro/oscuro"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20V2z"/><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+  </nav>
+</header>

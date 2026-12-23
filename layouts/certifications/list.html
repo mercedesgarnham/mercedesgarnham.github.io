@@ -1,0 +1,14 @@
+{{ define "main" }}{{ partial "section-head.html" . }}{{ $l := site.Language.Lang }}
+<h2>{{ i18n "training" }}</h2>
+{{ $items := sort site.Data.certifications "year" "desc" }}
+{{ if not $items }}{{ partial "empty.html" . }}{{ end }}
+<ul class="timeline">
+{{ range $items }}
+<li><span class="year">{{ .year }}</span>
+  <div><strong>{{ partial "loc" (dict "i" . "f" "title" "l" $l) }}</strong><br>
+  <span class="meta">{{ .institution }}{{ with .hours }} · {{ . }} {{ i18n "hours" }}{{ end }}</span>
+  {{ with .certificate }} · <a href="{{ partial "link.html" . }}">{{ i18n "certificate" }}</a>{{ end }}</div></li>
+{{ end }}</ul>
+{{ with site.Data.grants }}<h2>{{ i18n "grants" }}</h2>
+<ul class="timeline">{{ range . }}<li><span class="year">{{ .year }}</span><div>{{ partial "loc" (dict "i" . "f" "title" "l" $l) }}</div></li>{{ end }}</ul>{{ end }}
+{{ end }}

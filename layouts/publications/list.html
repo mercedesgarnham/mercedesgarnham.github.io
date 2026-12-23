@@ -1,0 +1,17 @@
+{{ define "main" }}{{ partial "section-head.html" . }}
+{{ $items := sort site.Data.publications "year" "desc" }}
+{{ if not $items }}{{ partial "empty.html" . }}{{ end }}
+{{ range $items }}
+<article class="item pub">
+  <span class="year">{{ .year }}</span>
+  <h3>{{ with .doi }}<a href="https://doi.org/{{ . }}">{{ end }}{{ .title }}{{ if .doi }}</a>{{ end }}</h3>
+  <p class="authors">{{ replace .authors "Didier Garnham M" "<strong>Didier Garnham M</strong>" | safeHTML }}</p>
+  <p class="meta"><em>{{ .journal }}</em>{{ with .details }}, {{ . }}{{ end }}{{ if eq .type "review" }} · <span class="badge">Review</span>{{ end }}{{ if eq .type "preprint" }} · <span class="badge">Preprint</span>{{ end }}</p>
+  <div class="links">
+    {{ with .doi }}<a class="btn" href="https://doi.org/{{ . }}">DOI</a>{{ end }}
+    {{ with .pmid }}<a class="btn" href="https://pubmed.ncbi.nlm.nih.gov/{{ . }}/">PubMed</a>{{ end }}
+    {{ with .pdf }}<a class="btn" href="{{ partial "link.html" . }}">{{ i18n "pdf" }}</a>{{ end }}
+    {{ with .code }}<a class="btn" href="{{ . }}">{{ i18n "code" }}</a>{{ end }}
+  </div>
+</article>
+{{ end }}{{ end }}

@@ -1,0 +1,84 @@
+# Cursos dictados / Courses taught
+# type: course | workshop
+# video: link a YouTube; materials: slides o repositorio
+- title_es: "Bioinformática: herramientas para el análisis de estructura, desorden e interacciones de proteínas"
+  title_en: "Bioinformatics tools for the analysis of protein structure, disorder and interactions"
+  type: course
+  institution: "UNSAM"
+  year: "2024 · 2026"
+  hours: 80
+  description_es: "Curso de grado y posgrado."
+  description_en: "Undergraduate and graduate course."
+- title_es: "Del genoma al transcriptoma: fundamentos y herramientas computacionales"
+  title_en: "From genome to transcriptome: fundamentals and computational tools"
+  type: course
+  institution: "UNSAM"
+  year: "2025"
+  hours: 36
+  description_es: "Docente y coordinadora. Modalidad híbrida (noviembre-diciembre 2025)."
+  description_en: "Instructor and coordinator. Hybrid format (November-December 2025)."
+- title_es: "Quimioinformática en Python"
+  title_en: "Chemoinformatics in Python"
+  type: course
+  institution: "UNSAM"
+  year: "2023 · 2025"
+  hours: "40-52"
+  description_es: "Curso de grado y posgrado."
+  description_en: "Undergraduate and graduate course."
+- title_es: "¿Cómo investigar? Edición Inteligencia Artificial"
+  title_en: "How to do research? Artificial Intelligence edition"
+  type: course
+  institution: "UNSAM"
+  year: "2024 · 2025"
+  hours: 80
+  description_es: "Docente y coordinadora. Curso de grado y posgrado (febrero 2024 y febrero 2025)."
+  description_en: "Instructor and coordinator. Undergraduate and graduate course (February 2024 and February 2025)."
+- title_es: "Genómica Aplicada"
+  title_en: "Applied Genomics"
+  type: course
+  institution: "FCEN - Universidad de Buenos Aires"
+  year: "2024 · 2025"
+  hours: 160
+  description_es: "Docente invitada. Curso presencial de grado y posgrado."
+  description_en: "Guest instructor. In-person undergraduate and graduate course."
+- title_es: "Prácticas de programación efectiva"
+  title_en: "Effective programming practices"
+  type: workshop
+  institution: "RSG Argentina / BioDev Network"
+  year: "2025"
+  hours: 4
+  description_es: "Taller del bloque de habilidades profesionales (mayo 2025)."
+  description_en: "Workshop from the professional skills block (May 2025)."
+  video: "https://www.youtube.com/watch?v=4-OCuAulAds"
+  materials: "https://drive.google.com/file/d/1xix2DmBXIqC_TzhKq-kW576g9w7DeCcy/view?usp=sharing"
+  page: "https://rsg-argentina.netlify.app/workshops/practicas_programacion_efectiva/"
+- title_es: "Habilidades de presentación efectivas"
+  title_en: "Effective presentation skills"
+  type: workshop
+  institution: "RSG Argentina / BioDev Network"
+  year: "2025"
+  hours: 4
+  description_es: "Taller del bloque de habilidades profesionales (junio 2025)."
+  description_en: "Workshop from the professional skills block (June 2025)."
+  materials: "https://drive.google.com/file/d/1Dw1B5g7WPrYxPrRVhZXKRkxf1G0dGVUr/view?usp=sharing"
+  page: "https://rsg-argentina.netlify.app/workshops/habilidades_presentacion_efectiva/"
+- title_es: "Introducción práctica a Nextflow"
+  title_en: "Practical introduction to Nextflow"
+  type: workshop
+  institution: "RSG Argentina / BioDev Network"
+  year: "2025"
+  hours: 4
+  description_es: "Coordinadora del taller (julio 2025)."
+  description_en: "Workshop coordinator (July 2025)."
+  video: "https://www.youtube.com/watch?v=ekc6eEQzPcQ"
+  page: "https://rsg-argentina.netlify.app/workshops/nextflow/"
+- title_es: "Ciclo de talleres de bioinformática (Bash, Python, R, Git)"
+  title_en: "Bioinformatics workshop series (Bash, Python, R, Git)"
+  type: workshop
+  institution: "RSG Argentina"
+  year: "2024 -"
+  description_es: "Docente y coordinadora del ciclo de talleres introductorios."
+  description_en: "Instructor and coordinator of the introductory workshop series."
+  video: "https://www.youtube.com/watch?v=ife18aveWUQ"
+  materials: "https://drive.google.com/file/d/1LfXx4yLnfKRvyKKl03Tyio4Q7pPZkRoT/view?usp=drive_link"
+  page: "https://rsg-argentina.netlify.app/workshops/"
