@@ -1,0 +1,14 @@
+{{- $l := .Page.Language.Lang -}}
+<ol class="roadmap">
+{{- range site.Data.outreach }}
+  <li class="rm-item rm-{{ .org }}">
+    <span class="rm-year">{{ .year }}</span>
+    <div class="rm-card{{ if not .img }} noimg{{ end }}">
+      <span class="rm-org">{{ if eq .org "rsg" }}RSG Argentina{{ else if eq .org "wbds" }}WBDS-LA{{ else }}SEH2Bioinfo{{ end }}</span>
+      <h3>{{ partial "loc" (dict "i" . "f" "title" "l" $l) }}</h3>
+      <p>{{ partial "loc" (dict "i" . "f" "text" "l" $l) }}</p>
+      {{- with .img }}<img src="{{ printf "img/blog/comunidad/%s" . | relURL }}" alt="" loading="lazy">{{ end }}
+    </div>
+  </li>
+{{- end }}
+</ol>

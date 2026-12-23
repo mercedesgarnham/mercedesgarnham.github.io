@@ -1,0 +1,63 @@
+# Hitos de divulgación y comunidad (blog "Ocho años construyendo comunidad")
+- year: 2018
+  org: rsg
+  title_es: "Me sumo a RSG Argentina"
+  title_en: "I join RSG Argentina"
+  text_es: "Empiezo como voluntaria y participo del 3SAJIB en la Fundación Instituto Leloir, donde hago el workshop de NGS."
+  text_en: "I start as a volunteer and attend 3SAJIB at Fundación Instituto Leloir, where I take the NGS workshop."
+- year: 2019
+  org: rsg
+  title_es: "4SAJIB en la Universidad Nacional de Quilmes"
+  title_en: "4SAJIB at Universidad Nacional de Quilmes"
+  text_es: "Primer simposio en el comité organizador. Además presento una charla oral."
+  text_en: "My first symposium on the organizing committee. I also give an oral talk."
+  img: 4sajib.jpg
+- year: 2020
+  org: wbds
+  title_es: "Pandemia: todo pasa a ser virtual"
+  title_en: "Pandemic: everything goes online"
+  text_es: "Organizamos el 5SAJIB virtual y me sumo a Women in Bioinformatics and Data Science LA, en el equipo técnico y de moderación de su 1° congreso."
+  text_en: "We run 5SAJIB online and I join Women in Bioinformatics and Data Science LA, on the technical and moderation team of its 1st conference."
+  img: 5sajib.jpg
+- year: 2021
+  org: rsg
+  title_es: "Vicepresidenta de RSG Argentina"
+  title_en: "Vice-president of RSG Argentina"
+  text_es: "6SAJIB virtual. En WBDS-LA coordino el espacio de formación continua y organizamos el 2° congreso."
+  text_en: "6SAJIB online. At WBDS-LA I coordinate continuing education and we organize the 2nd conference."
+  img: 6sajib.jpg
+- year: 2022
+  org: seh2
+  title_es: "Nace SEH2Bioinfo"
+  title_en: "SEH2Bioinfo is born"
+  text_es: "1° Simposio de Estudiantes Hispanohablantes de Bioinformática, junto a grupos regionales de toda Iberoamérica. También el 7SAJIB híbrido y el 3° congreso de WBDS-LA."
+  text_en: "1st Spanish-speaking Students Symposium on Bioinformatics, with regional groups across Ibero-America. Also the hybrid 7SAJIB and the 3rd WBDS-LA conference."
+  img: 7sajib.jpg
+- year: 2023
+  org: rsg
+  title_es: "Presidenta de RSG Argentina"
+  title_en: "President of RSG Argentina"
+  text_es: "Organizamos el 8SAJIB en modalidad híbrida, con sede en la UNSAM."
+  text_en: "We organize the hybrid 8SAJIB, hosted at UNSAM."
+  img: 8sajib.jpg
+- year: 2024
+  org: rsg
+  title_es: "9SAJIB en La Plata y ciclo de talleres"
+  title_en: "9SAJIB in La Plata and a workshop series"
+  text_es: "Volvemos a la presencialidad en la Facultad de Ciencias Exactas de la UNLP y lanzamos el ciclo de talleres de Bash, Python, R y Git."
+  text_en: "Back in person at the Faculty of Exact Sciences, UNLP, and we launch the Bash, Python, R and Git workshop series."
+  img: talleres2024.jpg
+- year: 2025
+  org: rsg
+  title_es: "10° aniversario del SAJIB"
+  title_en: "10th SAJIB anniversary"
+  text_es: "Paso a ser tesorera. Organizamos el 2° SEH2Bioinfo y el 10SAJIB en la UNRaf (Rafaela), donde dicto el taller \"Quimioinformática asistida por IA\". Con BioDev Network sumamos talleres de Nextflow, programación efectiva y presentaciones."
+  text_en: "I become treasurer. We organize the 2nd SEH2Bioinfo and 10SAJIB at UNRaf (Rafaela), where I teach the \"AI-assisted cheminformatics\" workshop. With BioDev Network we add workshops on Nextflow, effective programming and presentations."
+  img: 10sajib.jpg
+- year: 2026
+  org: rsg
+  title_es: "11SAJIB en Pergamino y más talleres"
+  title_en: "11SAJIB in Pergamino and more workshops"
+  text_es: "11SAJIB en la UNNOBA. Organizo el taller \"Del FASTQ al resultado biológico\" (RNA-seq) y dicto \"Gestión de proyectos bioinformáticos y buenas prácticas en GitHub\"."
+  text_en: "11SAJIB at UNNOBA. I organize the \"From FASTQ to biological results\" (RNA-seq) workshop and teach \"Bioinformatics project management and GitHub best practices\"."
+  img: 11sajib.jpg
