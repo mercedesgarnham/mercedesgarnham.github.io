@@ -6,8 +6,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
   <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
-  <meta property="og:title" content="{{ .Title }}">
-  <meta property="og:image" content="{{ site.Params.avatar | absURL }}">
+  <meta property="og:title" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}">
+  <meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:image" content="{{ printf "img/og-%s.png" site.Language.Lang | absURL }}">
+  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#7b4a26">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   {{ range .AllTranslations }}<link rel="alternate" hreflang="{{ .Lang }}" href="{{ .Permalink }}">{{ end }}
   {{ $css := resources.Get "css/main.css" | minify | fingerprint }}
   <link rel="stylesheet" href="{{ $css.RelPermalink }}">
@@ -20,8 +28,21 @@
 <body>
   {{ partial "nav.html" . }}
   <main>{{ block "main" . }}{{ end }}</main>
-  <footer>© {{ now.Year }} Mercedes Didier Garnham · <a href="{{ site.Params.github }}/mercedesgarnham.github.io">Hugo + GitHub Pages</a></footer>
+  {{ if not .IsHome }}{{ with site.Params.cv }}<a class="cv-fab" href="{{ . | absURL }}" title="{{ i18n "download_cv" }}">{{ partial "icons.html" "cv" }}<span>CV</span></a>{{ end }}{{ end }}
+  <footer class="site-footer">
+    <div class="foot-inner">
+      <div><strong class="foot-name">Mercedes Didier Garnham</strong><br><span class="meta">{{ site.Params.role }}</span></div>
+      {{ partial "social-icons.html" . }}
+    </div>
+    <p class="meta foot-small">© {{ now.Year }} · {{ i18n "last_update" }}: {{ now | time.Format ":date_long" }} · <a href="{{ site.Params.github }}/mercedesgarnham.github.io">Hugo + GitHub Pages</a></p>
+  </footer>
   <script>if('serviceWorker' in navigator){navigator.serviceWorker.getRegistrations().then(r=>r.forEach(x=>x.unregister()))}</script>
+  <script>
+  (()=>{const els=document.querySelectorAll('.reveal,.item,.card,.rm-item,.stat,.photo');if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  els.forEach(e=>e.classList.add('rv'));const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{rootMargin:'0px 0px -40px 0px'});els.forEach(e=>io.observe(e))})();
+  document.querySelectorAll('.cite-btn').forEach(b=>b.onclick=()=>{navigator.clipboard.writeText(b.dataset.cite).then(()=>{const t=b.querySelector('span');const o=t.textContent;t.textContent=b.dataset.ok;setTimeout(()=>t.textContent=o,1600)})});
+  document.querySelectorAll('.drop-btn').forEach(b=>b.onclick=e=>{e.stopPropagation();b.parentElement.classList.toggle('open')});document.addEventListener('click',()=>document.querySelectorAll('.dropdown.open').forEach(d=>d.classList.remove('open')));
+  </script>
   <script>document.getElementById('theme').onclick=()=>{const t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;localStorage.setItem('theme',t)}</script>
 </body>
 </html>

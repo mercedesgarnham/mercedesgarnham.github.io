@@ -1,15 +1,26 @@
 {{ define "main" }}
 {{ $l := site.Language.Lang }}{{ $p := site.Data.profile }}
-<section class="hero">
-  <img class="avatar" src="{{ site.Params.avatar | relURL }}" alt="Mercedes Didier Garnham">
-  <div>
-    <h1>{{ site.Title }}</h1>
-    <p class="role">{{ site.Params.role }}</p>
+{{ $pubs := where site.Data.publications "type" "ne" "thesis" }}
+<section class="hero hero-xl reveal">
+  <div class="hero-text">
+    <p class="eyebrow">{{ site.Params.role }}</p>
+    <h1 class="display">Mercedes<br>Didier Garnham</h1>
     <p class="org"><a href="{{ $p.organization.url }}">{{ $p.organization.name }}</a></p>
-    {{ partial "social.html" . }}
+    <div class="hero-actions">
+      {{ with site.Params.cv }}<a class="btn primary big" href="{{ . | absURL }}">{{ partial "icons.html" "cv" }} {{ i18n "download_cv" }}</a>{{ end }}
+      {{ with site.GetPage "/about" }}<a class="btn big" href="{{ .RelPermalink }}">{{ .Title }} →</a>{{ end }}
+    </div>
+    {{ partial "social-icons.html" . }}
   </div>
+  <div class="hero-photo"><span class="blob"></span><img class="avatar" src="{{ site.Params.avatar | relURL }}" alt="Mercedes Didier Garnham"></div>
 </section>
-<section class="about">
+<section class="stats home-stats reveal">
+  <a class="stat" href="{{ with site.GetPage "/publications" }}{{ .RelPermalink }}{{ end }}"><strong>{{ len $pubs }}</strong><span>{{ i18n "stat_papers" }}</span></a>
+  <a class="stat" href="{{ with site.GetPage "/talks" }}{{ .RelPermalink }}{{ end }}"><strong>{{ len site.Data.talks }}</strong><span>{{ i18n "stat_talks" }}</span></a>
+  <a class="stat" href="{{ with site.GetPage "/teaching" }}{{ .RelPermalink }}{{ end }}"><strong>{{ len site.Data.teaching }}</strong><span>{{ i18n "stat_courses" }}</span></a>
+  <a class="stat" href="{{ with site.GetPage "/projects" }}{{ .RelPermalink }}{{ end }}"><strong>{{ sub now.Year 2018 }}</strong><span>{{ i18n "stat_rsg" }}</span></a>
+</section>
+<section class="about reveal">
   <div class="bio">{{ .Content }}</div>
   <aside>
     <h3>{{ i18n "interests" }}</h3>
@@ -22,7 +33,7 @@
 </section>
 <section class="cards sections">
   {{ range slice "talks" "publications" "teaching" "certifications" "projects" }}
-    {{ with site.GetPage (printf "/%s" .) }}<a class="card" href="{{ .RelPermalink }}"><h3>{{ .Title }}</h3><p>{{ .Description }}</p></a>{{ end }}
+    {{ $k := . }}{{ with site.GetPage (printf "/%s" .) }}<a class="card section-card reveal" href="{{ .RelPermalink }}"><span class="sc-num">{{ index (dict "talks" "01" "publications" "02" "teaching" "03" "certifications" "04" "projects" "05") $k }}</span><h3>{{ .Title }}</h3><p>{{ .Description }}</p><span class="sc-arrow">→</span></a>{{ end }}
   {{ end }}
 </section>
 {{ with site.GetPage "/blog" }}

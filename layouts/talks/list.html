@@ -2,14 +2,30 @@
 {{ $items := sort site.Data.talks "year" "desc" }}
 {{ if not $items }}{{ partial "empty.html" . }}{{ end }}
 {{ $types := dict "invited" "invited" "oral" "oral" "poster" "poster_type" "workshop" "workshop" "talk" "talk" }}
-<div class="filters" id="filters">
-  <button class="btn primary" data-f="all">{{ if eq $l "es" }}Todas{{ else }}All{{ end }}</button>
-  {{ range slice "invited" "talk" "oral" "poster" }}<button class="btn" data-f="{{ . }}">{{ i18n (index $types .) }}</button>{{ end }}
+{{ $years := slice }}{{ range $items }}{{ $years = $years | append (string .year) }}{{ end }}{{ $years = uniq $years }}
+<div class="filterbar" id="filterbar">
+  <div class="chips" data-key="type">
+    <button class="chip on" data-v="all">{{ i18n "all" }}</button>
+    {{ range slice "invited" "talk" "oral" "poster" }}<button class="chip" data-v="{{ . }}">{{ i18n (index $types .) }}</button>{{ end }}
+  </div>
+  <div class="chips" data-key="topic">
+    <button class="chip on" data-v="all">{{ i18n "all_topics" }}</button>
+    {{ range slice "chagas" "ai" "covid" "community" }}<button class="chip" data-v="{{ . }}">{{ i18n (printf "topic_%s" .) }}</button>{{ end }}
+  </div>
+  <select data-key="year" aria-label="{{ i18n "all_years" }}"><option value="all">{{ i18n "all_years" }}</option>{{ range $years }}<option>{{ . }}</option>{{ end }}</select>
 </div>
 {{ $prev := "" }}
 {{ range $items }}
 {{ if ne (string .year) $prev }}<h2 class="yearhead">{{ .year }}</h2>{{ $prev = string .year }}{{ end }}
-<article class="item talk" data-type="{{ .type }}">
+{{ $t := printf "%s %s %s" .title_es (.title_en | default "") .event }}{{ $topics := slice }}
+{{ if findRE "(?i)cruzi|chagas|trypanosom|tdr targets|protozo|leishman|desatendid|neglected|antifung|rate-of-kill|cromano|chroman" $t }}{{ $topics = $topics | append "chagas" }}{{ end }}
+{{ if findRE "(?i)\\bIA\\b|\\bAI\\b|machine|learning|python|datos|data|xai|explicable|explainable|quimioinform|cheminform|inteligencia" $t }}{{ $topics = $topics | append "ai" }}{{ end }}
+{{ if findRE "(?i)sars|covid" $t }}{{ $topics = $topics | append "covid" }}{{ end }}
+{{ if findRE "(?i)women|wbds|sajib|comunidad|community|estudiantes|students|escs" $t }}{{ $topics = $topics | append "community" }}{{ end }}
+{{ $file := .poster | default .slides }}
+<article class="item talk fitem{{ if and $file (hasPrefix $file "files/") }} has-thumb{{ end }}" data-type="{{ .type }}" data-year="{{ .year }}" data-topic="{{ delimit $topics " " }}">
+  {{ if and $file (hasPrefix $file "files/") }}<a class="talk-thumb" href="{{ $file | relURL }}"><img src="{{ printf "img/thumbs/%s.jpg" (path.BaseName $file) | relURL }}" alt="" loading="lazy"></a>{{ end }}
+  <div class="talk-body">
   <span class="badge">{{ i18n (index $types .type) }}</span>{{ with .date }} <time>{{ time.Format ":date_long" . }}</time>{{ end }}
   {{ with partial "loc" (dict "i" . "f" "award" "l" $l) }} <span class="badge award">★ {{ . }}</span>{{ end }}
   <h3>{{ partial "loc" (dict "i" . "f" "title" "l" $l) }}</h3>
@@ -21,12 +37,9 @@
     {{ with .video }}<a class="btn primary" href="{{ . }}">▶ {{ i18n "video" }}</a>{{ end }}
     {{ with .abstracts }}<a class="btn" href="{{ partial "link.html" . }}">{{ i18n "abstracts" }}</a>{{ end }}
   </div>{{ end }}
+  </div>
 </article>
 {{ end }}
-<script>
-document.querySelectorAll('#filters button').forEach(b=>b.onclick=()=>{const f=b.dataset.f;
-document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('primary',x===b));
-document.querySelectorAll('.talk').forEach(a=>a.hidden=!(f==='all'||a.dataset.type===f));
-document.querySelectorAll('.yearhead').forEach(h=>{let n=h.nextElementSibling,v=false;while(n&&!n.classList.contains('yearhead')){if(n.classList.contains('talk')&&!n.hidden)v=true;n=n.nextElementSibling}h.hidden=!v})});
-</script>
+<p class="empty" id="noresults" hidden>—</p>
+{{ partial "filter-js.html" . }}
 {{ end }}

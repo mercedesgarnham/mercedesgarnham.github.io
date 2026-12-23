@@ -7,7 +7,8 @@
 <h2>{{ i18n "communities" }}</h2>
 <div class="cards">
 {{ range site.Data.projects }}
-<a class="card" href="{{ .url }}">
+<a class="card img-card" href="{{ .url }}">
+  <div class="card-img">{{ with .img }}<img src="{{ . | relURL }}" alt="" loading="lazy">{{ else }}<span class="thumb-ph">{{ substr .name 0 1 }}</span>{{ end }}</div>
   <h3>{{ .name }}</h3>
   <p>{{ partial "loc" (dict "i" . "f" "description" "l" $l) }}</p>
   {{ with .tags }}<ul class="tags small">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
@@ -17,7 +18,7 @@
 <ul class="timeline">{{ range . }}<li><span class="year">{{ .date }}</span><div><strong>{{ .name }}</strong><br><span class="meta">{{ .place }}</span></div></li>{{ end }}</ul>{{ end }}
 <h2>{{ i18n "all_repos" }}</h2>
 <div class="cards">{{ range site.Data.repos }}
-<div class="card"><h3><a href="{{ .url }}">{{ .name }}</a></h3><p>{{ partial "loc" (dict "i" . "f" "description" "l" $l) }}</p><p class="meta">{{ .language }}</p>
+<div class="card img-card"><a class="card-img" href="{{ .url }}"><img src="https://opengraph.githubassets.com/1/{{ replace .url "https://github.com/" "" }}" alt="" loading="lazy"></a><h3><a href="{{ .url }}">{{ .name }}</a></h3><p>{{ partial "loc" (dict "i" . "f" "description" "l" $l) }}</p><p class="meta">{{ .language }}</p>
 <p class="links"><a class="btn small" href="{{ .url }}">GitHub</a>{{ with .app }} <a class="btn small" href="{{ . }}">App</a>{{ end }}</p></div>
 {{ end }}</div>
 {{ end }}

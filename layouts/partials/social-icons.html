@@ -1,0 +1,6 @@
+<div class="social-icons">
+  {{ with site.Params.scholar }}<a href="{{ . }}" aria-label="Google Scholar" title="Google Scholar">{{ partial "icons.html" "scholar" }}</a>{{ end }}
+  {{ with site.Params.github }}<a href="{{ . }}" aria-label="GitHub" title="GitHub">{{ partial "icons.html" "github" }}</a>{{ end }}
+  {{ with site.Params.linkedin }}<a href="{{ . }}" aria-label="LinkedIn" title="LinkedIn">{{ partial "icons.html" "linkedin" }}</a>{{ end }}
+  {{ with site.Params.twitter }}<a href="{{ . }}" aria-label="X / Twitter" title="X / Twitter">{{ partial "icons.html" "x" }}</a>{{ end }}
+</div>

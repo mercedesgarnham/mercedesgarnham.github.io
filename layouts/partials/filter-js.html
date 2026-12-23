@@ -1,0 +1,8 @@
+<script>
+(()=>{const bar=document.getElementById('filterbar');if(!bar)return;const st={};
+const apply=()=>{let n=0;document.querySelectorAll('.fitem').forEach(a=>{let ok=true;for(const k in st){const v=st[k];if(v==='all')continue;const d=(a.dataset[k]||'').split(' ');if(!d.includes(v))ok=false}a.hidden=!ok;if(ok)n++});
+document.querySelectorAll('.yearhead').forEach(h=>{let x=h.nextElementSibling,v=false;while(x&&!x.classList.contains('yearhead')){if(x.classList.contains('fitem')&&!x.hidden)v=true;x=x.nextElementSibling}h.hidden=!v});
+const nr=document.getElementById('noresults');if(nr)nr.hidden=n>0};
+bar.querySelectorAll('.chips').forEach(g=>{st[g.dataset.key]='all';g.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{g.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===c));st[g.dataset.key]=c.dataset.v;apply()})});
+bar.querySelectorAll('select').forEach(s=>{st[s.dataset.key]='all';s.onchange=()=>{st[s.dataset.key]=s.value;apply()}});})();
+</script>

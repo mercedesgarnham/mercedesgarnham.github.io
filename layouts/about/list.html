@@ -1,0 +1,28 @@
+{{ define "main" }}{{ $l := site.Language.Lang }}{{ $p := site.Data.profile }}
+<section class="about-head reveal">
+  <img class="avatar" src="{{ site.Params.avatar | relURL }}" alt="Mercedes Didier Garnham">
+  <div>
+    <h1>{{ .Title }}</h1>
+    <p class="lead">{{ site.Params.role }}</p>
+    {{ partial "social-icons.html" . }}
+  </div>
+</section>
+<div class="bio">{{ with site.Home.Content }}{{ . }}{{ end }}</div>
+<h2>{{ i18n "career" }}</h2>
+<ol class="roadmap career">
+{{ range site.Data.career }}
+  <li class="rm-item rm-{{ .kind }}">
+    <span class="rm-year">{{ .year }}</span>
+    <div class="rm-card noimg">
+      <span class="rm-org">{{ i18n (printf "kind_%s" .kind) }}</span>
+      <h3>{{ partial "loc" (dict "i" . "f" "title" "l" $l) }}</h3>
+      <p>{{ partial "loc" (dict "i" . "f" "text" "l" $l) }}</p>
+    </div>
+  </li>
+{{ end }}
+</ol>
+<h2>{{ i18n "grants_awards" }}</h2>
+<ul class="timeline">{{ range site.Data.grants }}<li><span class="year">{{ .year }}</span><div>{{ partial "loc" (dict "i" . "f" "title" "l" $l) }}</div></li>{{ end }}</ul>
+<h2>{{ i18n "interests" }}</h2>
+<ul class="tags">{{ range index $p (printf "interests_%s" $l) }}<li>{{ . }}</li>{{ end }}</ul>
+{{ end }}
