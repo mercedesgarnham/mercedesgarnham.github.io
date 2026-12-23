@@ -14,6 +14,10 @@
   institution: "Chan Zuckerberg Initiative, EMBL-EBI, UCR, CABANA"
   year: 2026
   hours: 50
+- title_es: "VEuPathDB Virtual Workshop"
+  title_en: "VEuPathDB Virtual Workshop"
+  institution: "VEuPathDB (Eukaryotic Pathogen, Vector & Host Informatics Resources)"
+  year: 2025
 - title_es: "Taller \"Enseñar con y enseñar sobre IA\""
   title_en: "Workshop \"Teaching with and about AI\""
   institution: "SIED, UNSAM"
@@ -71,6 +75,10 @@
   institution: "INTA"
   year: 2020
   hours: 40
+- title_es: "Workshop de Machine Learning (4SAJIB)"
+  title_en: "Machine Learning workshop (4SAJIB)"
+  institution: "RSG Argentina"
+  year: 2019
 - title_es: "Escuela de Bioinformática"
   title_en: "School of Bioinformatics"
   institution: "Fundación Instituto Leloir / A2B2C"

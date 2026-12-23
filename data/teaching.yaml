@@ -1,8 +1,8 @@
 # Cursos dictados / Courses taught
 # type: course | workshop
 # video: link a YouTube; materials: slides o repositorio
-- title_es: "Bioinformática: herramientas para el análisis de estructura, desorden e interacciones de proteínas"
-  title_en: "Bioinformatics tools for the analysis of protein structure, disorder and interactions"
+- title_es: "Bioinformática aplicada al análisis de estructura, interacciones y diseño de proteínas"
+  title_en: "Bioinformatics applied to the analysis of protein structure, interactions and design"
   type: course
   institution: "UNSAM"
   year: "2024 · 2026"
