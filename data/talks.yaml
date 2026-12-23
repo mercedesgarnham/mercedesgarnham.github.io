@@ -43,6 +43,7 @@
   event: XXVII Congress of the Latin American Federation of Parasitology (FLAP)
   year: 2024
   abstracts: https://protozoologia.org.ar/data/revistas/PARASITUS_vol-3_2024.pdf
+  poster: files/talks/2024-flap-poster.pdf
 - title_es: Evaluation of Machine Learning Models for Predicting Drug-Protein Interaction Bioactivities
   title_en: Evaluation of Machine Learning Models for Predicting Drug-Protein Interaction Bioactivities
   type: poster
@@ -121,6 +122,7 @@
   type: poster
   event: 6° Simposio Argentino de Jóvenes Investigadores en Bioinformática (6SAJIB)
   year: 2021
+  poster: files/talks/2021-6sajib-poster-covid.pdf
 - title_es: Estudio epidemiológico de cáncer y COVID-19 en un área suburbana densamente poblada
   title_en: Epidemiological study of cancer and COVID-19 in a densely populated suburban area
   type: poster
@@ -136,16 +138,19 @@
   type: oral
   event: 1° Congreso de Women in Bioinformatics and Data Science LA
   year: 2020
+  poster: files/talks/2020-wbds-poster.pdf
 - title_es: 'Computational repositioning of bioactive compounds: identification of conserved druggable modules between yeasts and trypanosomes'
   title_en: 'Computational repositioning of bioactive compounds: identification of conserved druggable modules between yeasts and trypanosomes'
   type: poster
   event: 6th European Student Council Symposium (ESCS 2020)
   year: 2020
+  poster: files/talks/2020-escs-poster.pdf
 - title_es: 'In silico repositioning of bioactive compounds: identification of conserved druggable modules between yeasts and trypanosomatids'
   title_en: 'In silico repositioning of bioactive compounds: identification of conserved druggable modules between yeasts and trypanosomatids'
   type: poster
   event: 5° Simposio Argentino de Jóvenes Investigadores en Bioinformática (5SAJIB)
   year: 2020
+  poster: files/talks/2020-5sajib-poster.pdf
 - title_es: 'In silico repositioning of bioactive compounds: identification of conserved druggable modules between yeasts and trypanosomatids'
   title_en: 'In silico repositioning of bioactive compounds: identification of conserved druggable modules between yeasts and trypanosomatids'
   type: oral
@@ -154,6 +159,7 @@
   location: Universidad Nacional de Quilmes, Argentina
   award_es: Mención a mejor presentación
   award_en: Best presenter mention
+  slides: files/talks/2019-4sajib-oral.pdf
 - title_es: 'In silico repositioning of bioactive compounds: identification of conserved druggable modules between yeasts and trypanosomatids'
   title_en: 'In silico repositioning of bioactive compounds: identification of conserved druggable modules between yeasts and trypanosomatids'
   type: poster
@@ -161,6 +167,7 @@
   year: 2019
   award_es: Mención a mejor póster
   award_en: Best poster mention
+  poster: files/talks/2019-sap-poster.pdf
 - title_es: 'In silico repositioning of bioactive compounds: identification of conserved druggable modules between yeasts and trypanosomatids'
   title_en: 'In silico repositioning of bioactive compounds: identification of conserved druggable modules between yeasts and trypanosomatids'
   type: poster
