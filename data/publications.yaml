@@ -1,6 +1,15 @@
 # Publicaciones / Publications
 # Para agregar un paper, copiá un bloque y completá los campos.
 # type: article | preprint | review | conference | thesis
+- title: "Purine derivatives as potential agents against Chagas disease: Ex vivo, in vitro, in silico evaluation, and identification of targets in Trypanosoma cruzi"
+  authors: "Delgado T, González-González A, Didier Garnham M, Salas-Sarduy E, Rivera G, Alonso V, Serra E, Gómez-Escobedo R, Bertrand JL, Nogueda-Torres B, Salas CO"
+  journal: "Biomedicine & Pharmacotherapy"
+  year: 2026
+  details: "200: 119636"
+  type: article
+  doi: "10.1016/j.biopha.2026.119636"
+  pmid: "42263497"
+  pdf: ""
 - title: "Prioritization of chemical scaffolds using the TDR Targets database: An integrative workflow for Trypanosoma cruzi drug discovery"
   authors: "Urán Landaburu L, Didier Garnham M, Salas Sarduy E, Agüero F"
   journal: "PLoS Neglected Tropical Diseases"

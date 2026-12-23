@@ -20,3 +20,8 @@
   language: "R"
   description_es: "Análisis de datos de secuenciación de SARS-CoV-2."
   description_en: "Analysis of SARS-CoV-2 sequencing data."
+- name: "yeast_to_tryp (Y2T)"
+  url: "https://github.com/trypanosomatics/yeast_to_tryp"
+  language: "Pipeline · Trypanosomatics Lab"
+  description_es: "Pipeline que analiza datos quimiogenómicos para encontrar módulos conservados entre levaduras y tripanosomátidos y proponer compuestos reposicionables."
+  description_en: "Pipeline that analyses chemogenomic data to find conserved modules between yeasts and trypanosomatids and propose repurposable compounds."

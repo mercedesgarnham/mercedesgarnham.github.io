@@ -32,4 +32,10 @@
   <p><a href="{{ .RelPermalink }}">{{ i18n "all_posts" }} →</a></p>
 </section>
 {{ end }}
+{{ with site.Data.press }}{{ $l := site.Language.Lang }}
+<section>
+  <h2>{{ i18n "in_media" }}</h2>
+  <ul class="timeline">{{ range . }}<li><span class="year">{{ with .date }}{{ substr . 0 4 }}{{ end }}</span><div><a href="{{ .url }}"><strong>{{ partial "loc" (dict "i" . "f" "title" "l" $l) }}</strong></a><br><span class="meta">{{ .outlet }}</span></div></li>{{ end }}</ul>
+</section>
+{{ end }}
 {{ end }}
