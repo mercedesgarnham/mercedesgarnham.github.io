@@ -9,6 +9,7 @@
   hours: 80
   description_es: "Curso de grado y posgrado."
   description_en: "Undergraduate and graduate course."
+  page: "https://bioinformatica-iib.github.io/estructural/"
 - title_es: "Del genoma al transcriptoma: fundamentos y herramientas computacionales"
   title_en: "From genome to transcriptome: fundamentals and computational tools"
   type: course
@@ -17,6 +18,7 @@
   hours: 36
   description_es: "Docente y coordinadora. Modalidad híbrida (noviembre-diciembre 2025)."
   description_en: "Instructor and coordinator. Hybrid format (November-December 2025)."
+  page: "https://mercedesgarnham.github.io/Curso-Omicas-UNSAM/"
 - title_es: "Quimioinformática en Python"
   title_en: "Chemoinformatics in Python"
   type: course
@@ -25,6 +27,7 @@
   hours: "40-52"
   description_es: "Curso de grado y posgrado."
   description_en: "Undergraduate and graduate course."
+  page: "https://bioinformatica-iib.github.io/quimioinformatica/"
 - title_es: "¿Cómo investigar? Edición Inteligencia Artificial"
   title_en: "How to do research? Artificial Intelligence edition"
   type: course

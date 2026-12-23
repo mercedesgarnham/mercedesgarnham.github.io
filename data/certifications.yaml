@@ -1,9 +1,10 @@
 # Cursos tomados y certificaciones / Training and certifications
 # certificate: "files/certificates/archivo.pdf" o link externo
-- title_es: "Diplomatura en Bionegocios (en curso)"
-  title_en: "Diploma in BioBusiness (in progress)"
-  institution: "UNSAM"
+- title_es: "Diplomatura en Bionegocios"
+  title_en: "Diploma in BioBusiness"
+  institution: "Escuela de Economía y Negocios, UNSAM"
   year: 2026
+  certificate: "https://v.pok.tech/r/5ad53074-e2b8-407a-84f6-2f5d46a99778"
 - title_es: "Especialización en Inteligencia Artificial (en curso)"
   title_en: "Specialization in Artificial Intelligence (in progress)"
   institution: "UNAHUR"
@@ -13,6 +14,10 @@
   institution: "Chan Zuckerberg Initiative, EMBL-EBI, UCR, CABANA"
   year: 2026
   hours: 50
+- title_es: "Taller \"Enseñar con y enseñar sobre IA\""
+  title_en: "Workshop \"Teaching with and about AI\""
+  institution: "SIED, UNSAM"
+  year: 2025
 - title_es: "Programación en Python para análisis de datos y machine learning"
   title_en: "Python programming for data analysis and machine learning"
   institution: "UNCuyo"
@@ -23,11 +28,34 @@
   institution: "Wellcome Connecting Science / CNPEM, Brasil"
   year: 2023
   hours: 45
-- title_es: "Curso Internacional de Biología Molecular de Tripanosomátidos"
-  title_en: "International Course on Molecular Biology of Trypanosomatids"
+- title_es: "X Curso Internacional de Biología Molecular de Tripanosomátidos"
+  title_en: "10th International Course on Molecular Biology of Trypanosomatids"
   institution: "INGEBI / UNU-BIOLAC"
   year: 2023
   hours: 50
+- title_es: "Working with Pathogen Genomes (Latinoamérica y el Caribe, virtual)"
+  title_en: "Working with Pathogen Genomes (Latin America and the Caribbean, virtual)"
+  institution: "Wellcome Connecting Science"
+  year: 2022
+- title_es: "Bacterial Genomes: Disease Outbreaks and Antimicrobial Resistance"
+  title_en: "Bacterial Genomes: Disease Outbreaks and Antimicrobial Resistance"
+  institution: "Wellcome Connecting Science / FutureLearn"
+  year: 2022
+- title_es: "Biología Molecular de Eucariotas Inferiores (curso de posgrado)"
+  title_en: "Molecular Biology of Lower Eukaryotes (graduate course)"
+  institution: "FCEN - UBA"
+  year: 2021
+  hours: 240
+- title_es: "Introducción a la Bioinformática (curso de grado y posgrado)"
+  title_en: "Introduction to Bioinformatics (undergraduate and graduate course)"
+  institution: "IIB - UNSAM"
+  year: 2021
+  hours: 112
+- title_es: "Programación en Python (curso de posgrado)"
+  title_en: "Python Programming (graduate course)"
+  institution: "ECyT - UNSAM"
+  year: 2021
+  hours: 96
 - title_es: "SARS-CoV-2: bioinformática aplicada a la evolución viral y la vigilancia genómica"
   title_en: "SARS-CoV-2: bioinformatics applied to viral evolution and genomic surveillance"
   institution: "FCEN - UBA, Instituto de Cálculo"
@@ -43,3 +71,11 @@
   institution: "INTA"
   year: 2020
   hours: 40
+- title_es: "Escuela de Bioinformática"
+  title_en: "School of Bioinformatics"
+  institution: "Fundación Instituto Leloir / A2B2C"
+  year: 2018
+- title_es: "Workshop de NGS (3SAJIB)"
+  title_en: "NGS workshop (3SAJIB)"
+  institution: "RSG Argentina"
+  year: 2018
